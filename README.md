@@ -24,42 +24,20 @@ The following diagram illustrates how the 25 portfolio projects are classified a
 
 ```mermaid
 graph TD
-    classDef business fill:#f9f,stroke:#333,stroke-width:2px;
-    classDef ops fill:#bbf,stroke:#333,stroke-width:2px;
-    classDef space fill:#fbb,stroke:#333,stroke-width:2px;
+    classDef category fill:#e1f5fe,stroke:#03a9f4,stroke-width:2px;
     classDef root fill:#eee,stroke:#333,stroke-width:3px;
 
-    R[Data Science & Physics Portfolio]:::root --> B[Revenue & Customer Analytics]:::business
-    R --> O[Operations & Intelligent Logistics]:::ops
-    R --> S[Aerospace, Astrophysics & Physics]:::space
+    R[Data Science & Physics Portfolio]:::root --> B[Revenue & Customer Analytics]:::category
+    R --> O[Operations & Intelligent Logistics]:::category
+    R --> S[Aerospace & Physics Simulations]:::category
 
-    B --> B1[Customer Churn & Survival - P1]
-    B --> B2[RFM Clustering Segments - P2]
-    B --> B3[Sales Forecasting & EOQ - P3]
-    B --> B4[Credit Scorecards WoE/IV - P4]
-    B --> B5[A/B Bootstrapping CRO - P5]
-    B --> B6[Attrition Cost Optimization - P6]
-    B --> B7[Apriori Recommender Rules - P7]
-    B --> B8[Customer Lifetime Value - P8]
-    B --> B9[Feedback Sentiment & LDA - P9]
-    B --> B10[Marketing Mix Modeling - P10]
-
-    O --> O1[Healthcare Readmissions - P11]
-    O --> O2[RidgeCV Property Appraisal - P12]
-    O --> O3[Dropout Decision Trees - P13]
-    O --> O4[Agricultural Yield Curves - P14]
-    O --> O5[Isolation Forest Cybersecurity - P15]
-    O --> O6[Vehicle Routing 2-Opt Heuristics - P16]
-    O --> O7[Legal Text Classifier & Clause SVM - P17]
-    O --> O8[Solar Generation Weather Forecaster - P18]
-    O --> O9[Player Cohort KM & Coins Balance - P19]
-    O --> O10[Fair Lending Disparate Impact - P20]
-
-    S --> S1[Transit Photometry & Limb Darkening - P21]
-    S --> S2[RK4 Hohmann Satellite Transfer - P22]
-    S --> S3[Space Weather Poisson Telemetry - P23]
-    S --> S4[Asteroid Target b-plane Monte Carlo - P24]
-    S --> S5[Relativity LIGO Wave Matched Filter - P25]
+    B --> B_G1[P1-P5: Churn, Segmentation, Sales, Credit Risk, CRO]
+    B --> B_G2[P6-P10: Attrition, Recommendations, CLV, NLP Sentiment, MMM]
+    
+    O --> O_G1[P11-P15: Clinical, Property Valuation, Student Risk, Soil Crop, Security]
+    O --> O_G2[P16-P20: Route Optimizer, Legal Document SVM, Solar Forecast, Player KM, Bias Audit]
+    
+    S --> S_G1[P21-P25: Stellar Transit, RK4 Orbit Transfer, Telemetry MAD, Asteroid Collision, LIGO Wave]
 ```
 
 ---
@@ -499,36 +477,13 @@ The following flowchart illustrates the processing pipeline for the advanced phy
 
 ```mermaid
 flowchart TD
-    classDef step fill:#e1f5fe,stroke:#03a9f4,stroke-width:2px;
-    classDef input fill:#fff3e0,stroke:#ff9800,stroke-width:2px;
-    classDef output fill:#e8f5e9,stroke:#4caf50,stroke-width:2px;
+    classDef step fill:#ede7f6,stroke:#673ab7,stroke-width:2px;
+    classDef root fill:#e8f5e9,stroke:#4caf50,stroke-width:2px;
 
-    subgraph P21[Exoplanet Transit Photometry]
-        I1[Raw Light Curve Data]:::input --> S1_1[Rolling MAD Filter]:::step
-        S1_1 --> S1_2[Detrending Median Filter]:::step
-        S1_2 --> S1_3[Phase-Folding Period Search]:::step
-        S1_3 --> S1_4[Limb-Darkened Fit]:::step
-        S1_4 --> O1_1[Planetary Radius & Orbit]:::output
-    end
-
-    subgraph P22[Hohmann Orbit Transfer]
-        I2[Initial LEO State Vector]:::input --> S2_1[RK4 Keplerian Integrator]:::step
-        S2_1 --> S2_2[Maneuver 1: LEO Departure Burn]:::step
-        S2_2 --> S2_3[RK4 Elliptical Transfer Orbit]:::step
-        S2_3 --> S2_4[Maneuver 2: MEO Circularization Burn]:::step
-        S2_4 --> S2_5[Specific Mechanical Energy Audit]:::step
-        S2_5 --> O2_1[Orbit Transfer Trajectory]:::output
-    end
-
-    subgraph P25[LIGO Matched Filter Denoising]
-        I3[Raw Interferometer Strain]:::input --> S3_1[Fast Fourier Transform]:::step
-        I4[Chirp Waveform Template]:::input --> S3_2[Fast Fourier Transform]:::step
-        S3_1 --> S3_3[Wiener Filter: Scale by PSD]:::step
-        S3_2 --> S3_3
-        S3_3 --> S3_4[Inverse Fast Fourier Transform]:::step
-        S3_4 --> S3_5[SNR Peak Alignment]:::step
-        S3_5 --> O3_1[Merger Time & Chirp Mass]:::output
-    end
+    A[Data Inputs: Telemetry, Trajectory Coordinates, LIGO Strain]:::root --> B[Data Processing: Rolling MAD, Detrending, FFT Conversion]:::step
+    B --> C[Physics Solvers: Kepler Phase Folding, RK4 Trajectory Solver, Wiener Filter]:::step
+    C --> D[Physical Estimates: Transit Depth, Orbital Delta-V, Chirp Mass]:::step
+    D --> E[Scientific Validation: Energy Conservation, Signal SNR Detection]:::root
 ```
 
 ---
@@ -539,31 +494,13 @@ To scale these 25 standalone models, the company should deploy them within a uni
 
 ```mermaid
 flowchart LR
-    classDef source fill:#f3e5f5,stroke:#9c27b0,stroke-width:2px;
-    classDef storage fill:#fffde7,stroke:#fbc02d,stroke-width:2px;
-    classDef compute fill:#ede7f6,stroke:#673ab7,stroke-width:2px;
-    classDef registry fill:#e8eaf6,stroke:#3f51b5,stroke-width:2px;
-
-    S1[Business Databases]:::source --> ETL[ETL Pipeline: Airflow]
-    S2[IoT / Telemetry Sensors]:::source --> ETL
+    classDef nodeStyle fill:#fff3e0,stroke:#ff9800,stroke-width:2px;
     
-    ETL --> DW[(Cloud Data Warehouse: BigQuery / Snowflake)]:::storage
-    
-    DW --> FastAPI[FastAPI Prediction Server]:::compute
-    
-    subgraph ComputeEnv[Production Inference Environment]
-        FastAPI --> Model1[Churn Model Docker]
-        FastAPI --> Model2[Inventory Forecast Docker]
-        FastAPI --> Model3[Anomaly Detector Docker]
-        FastAPI --> Model4[Telemetry Audit Docker]
-    end
-    
-    Model1 --> MLflow[MLflow Model Registry]:::registry
-    Model2 --> MLflow
-    Model3 --> MLflow
-    Model4 --> MLflow
-    
-    MLflow --> Monitoring[Model Drift & Fairness Audits]:::registry
+    DataSources[Data Sources: DBs, IoT Telemetry]:::nodeStyle --> Airflow[Orchestration: Airflow ETL]:::nodeStyle
+    Airflow --> Warehouse[(Data Warehouse: Snowflake / BigQuery)]:::nodeStyle
+    Warehouse --> API[API Prediction Layer: FastAPI / Docker]:::nodeStyle
+    API --> Models[ML Models: Churn, Forecast, Anomaly, Telemetry]:::nodeStyle
+    Models --> MLflow[Model Registry & Drift Monitoring: MLflow]:::nodeStyle
 ```
 
 ### 6.1 Data Pipeline and ETL Integration
