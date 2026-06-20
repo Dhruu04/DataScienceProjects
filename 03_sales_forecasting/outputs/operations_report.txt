@@ -1,0 +1,18 @@
+=== Supply Chain & Inventory Optimization Report ===
+
+Average Daily Demand: 190.06 units
+Estimated Annualized Demand: 69371.94 units
+
+--- Optimized Stock Parameters ---
+1. Safety Stock (SS): 200 units
+   - Ensures 95% protection against demand variance during lead time.
+2. Reorder Point (ROP): 1531 units
+   - Place an order of size EOQ when inventory drops to or below this level.
+3. Economic Order Quantity (EOQ): 1666 units
+   - Mathematically balances ordering costs ($50/order) and holding costs ($2.50/unit/year).
+
+--- Simulation Diagnostics (90-Day Horizon) ---
+- Simulated Window: 90 days
+- Replenishment Orders Placed: 12
+- Stockout Days: 1 days
+- Service Level Achieved: 98.9%

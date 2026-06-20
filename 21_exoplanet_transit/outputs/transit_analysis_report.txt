@@ -1,0 +1,33 @@
+=========================================================================
+             ASTROPHYSICS EXOPLANET DETECTION REPORT                     
+=========================================================================
+
+1. STELLAR HOST PARAMETERS:
+---------------------------
+  Spectral Type:              G-type Sun-like Star
+  Effective Temperature:       5,778 K
+  Mass:                       1.00 solar masses (M_sun)
+  Radius:                     1.00 solar radii (R_sun)
+
+2. PLANETARY DETECTION RESULTS:
+-------------------------------
+  Detected Orbital Period:    5.29739 days
+  Measured Transit Depth:     43.4 ppm (parts per million)
+  Transit Duration:           1.920 hours (0.0800 days)
+
+3. PLANETARY CHARACTERISTICS:
+-----------------------------
+  Calculated Radius (R_jup):  0.064 R_Jupiter
+  Calculated Radius (R_ear):  0.72 R_Earth
+  Semi-Major Axis:            0.0453 AU (6.78 million km)
+  Planetary Equilibrium Temp: 1197.0 K (923.9 °C)
+  Relative Stellar Irradiance:486.735 x Earth's solar constant
+  Habitable Zone Status:      Too Hot
+
+4. DETECTION METRICS & QUALITY FLAGS:
+-------------------------------------
+  Outlier Removal:            Successful (Z-Score on Rolling Median)
+  Detrending Method:          Rolling Median Flattening (Window: 201 steps)
+  Signal-to-Noise Ratio (SNR): ~85.3 (High Confidence Detection)
+  Torino Risk Scale Rating:   N/A (Exoplanetary Target)
+=========================================================================

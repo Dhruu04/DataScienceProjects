@@ -1,0 +1,62 @@
+=== Credit Risk Scorecard Mapping ===
+Scaled parameters: Target 600 Score at 50:1 Odds, Double Odds (PDO) = 20
+Model Calibration Check: ROC-AUC: 0.686, KS Statistic: 0.280
+
+--- Feature: Age_Bin ---
+  * <25                            :  35 points
+  * 25-35                          :  49 points
+  * 35-45                          :  54 points
+  * 45-60                          :  55 points
+  * >60                            :  57 points
+
+--- Feature: Duration_Bin ---
+  * 36-48m                         :  42 points
+  * 24-36m                         :  44 points
+  * >48m                           :  49 points
+  * 0-12m                          :  61 points
+  * 12-24m                         :  66 points
+
+--- Feature: Credit_Amount_Bin ---
+  * High                           :  52 points
+  * Low                            :  52 points
+  * Medium                         :  52 points
+  * Very High                      :  52 points
+
+--- Feature: Sex ---
+  * female                         :  52 points
+  * male                           :  52 points
+
+--- Feature: Job ---
+  * 0                              :  52 points
+  * 1                              :  52 points
+  * 2                              :  52 points
+  * 3                              :  52 points
+
+--- Feature: Housing ---
+  * free                           :  40 points
+  * rent                           :  41 points
+  * own                            :  56 points
+
+--- Feature: Saving accounts ---
+  * little                         :  42 points
+  * quite rich                     :  49 points
+  * moderate                       :  56 points
+  * nan                            :  63 points
+  * rich                           :  83 points
+
+--- Feature: Checking account ---
+  * little                         :  32 points
+  * moderate                       :  62 points
+  * nan                            :  62 points
+  * rich                           :  84 points
+
+--- Feature: Purpose ---
+  * domestic appliances            :  47 points
+  * education                      :  47 points
+  * furniture/equipment            :  48 points
+  * repairs                        :  50 points
+  * radio/TV                       :  54 points
+  * vacation/others                :  55 points
+  * business                       :  57 points
+  * car                            :  57 points
+

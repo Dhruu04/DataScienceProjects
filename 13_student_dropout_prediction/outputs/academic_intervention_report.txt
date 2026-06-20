@@ -1,0 +1,56 @@
+=== Academic Analytics: Student Early Warning Report ===
+
+Model Diagnostic AUC: 0.708
+Cohort Average Attendance Rate: 84.5%
+Cohort Average Midterm Grade   : 69.9/100
+
+--- Extracted Early-Warning Logical Rules (Decision Tree) ---
+|--- AttendanceRate <= 0.75
+|   |--- StudyHoursWeekly <= 13.50
+|   |   |--- AttendanceRate <= 0.57
+|   |   |   |--- class: 0
+|   |   |--- AttendanceRate >  0.57
+|   |   |   |--- LMSAccessFrequency <= 7.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- LMSAccessFrequency >  7.50
+|   |   |   |   |--- class: 1
+|   |--- StudyHoursWeekly >  13.50
+|   |   |--- AttendanceRate <= 0.67
+|   |   |   |--- HighSchoolGPA <= 3.43
+|   |   |   |   |--- class: 0
+|   |   |   |--- HighSchoolGPA >  3.43
+|   |   |   |   |--- class: 1
+|   |   |--- AttendanceRate >  0.67
+|   |   |   |--- MidtermGrade <= 97.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- MidtermGrade >  97.50
+|   |   |   |   |--- class: 0
+|--- AttendanceRate >  0.75
+|   |--- MidtermGrade <= 54.50
+|   |   |--- LMSAccessFrequency <= 71.50
+|   |   |   |--- Major_Computer Science <= 0.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- Major_Computer Science >  0.50
+|   |   |   |   |--- class: 1
+|   |   |--- LMSAccessFrequency >  71.50
+|   |   |   |--- LMSAccessFrequency <= 74.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- LMSAccessFrequency >  74.50
+|   |   |   |   |--- class: 1
+|   |--- MidtermGrade >  54.50
+|   |   |--- StudyHoursWeekly <= 5.50
+|   |   |   |--- HighSchoolGPA <= 2.97
+|   |   |   |   |--- class: 1
+|   |   |   |--- HighSchoolGPA >  2.97
+|   |   |   |   |--- class: 0
+|   |   |--- StudyHoursWeekly >  5.50
+|   |   |   |--- HighSchoolGPA <= 2.16
+|   |   |   |   |--- class: 1
+|   |   |   |--- HighSchoolGPA >  2.16
+|   |   |   |   |--- class: 0
+
+--- Core Strategic Recommendations ---
+1. Automated Attendance Alerts: Attendance is the earliest indicator of student distress.
+   Set automated advising notifications when a student's attendance falls below 80%.
+2. Early Midterm Intervention: Midterm grades below 55% represent the second critical risk gate.
+   Deploy tutoring cohorts immediately following midterm results to stabilize grades.

@@ -1,0 +1,13 @@
+=== Clean Energy Analytics: Solar Generation Forecast ===
+
+--- Model Accuracy Diagnostics ---
+- Forecast Coefficient of Determination (R2): 0.9997
+- Mean Absolute Forecast Error (MAE): 1.51 kWh
+- Root Mean Squared Forecast Error (RMSE): 2.36 kWh
+
+--- Core Clean Energy Insights ---
+1. High Temperature Efficiency Decay: The correlation heatmap reveals that while higher
+   temperature matches high solar generation, the efficiency of PV panels begins to decay
+   due to thermal resistance above 25C. Keep panels ventilated or consider cooling solutions.
+2. Weather Dependency: Irradiance and Cloud Cover are the primary indicators of energy feed.
+   Using this Random Forest predictor, grid operators can anticipate power swings to manage storage.

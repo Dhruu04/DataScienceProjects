@@ -1,0 +1,36 @@
+=== Product Recommendation & Affinity Report ===
+
+Total Unique Customers: 500
+Total Unique Products: 20
+
+--- Top 8 Association Rules (Market Basket Analysis) ---
+- Rule: [Breakfast Granola] ==> [Organic Whole Milk]
+  Support: 0.023, Confidence: 0.216, Lift: 1.26
+- Rule: [Organic Whole Milk] ==> [Breakfast Granola]
+  Support: 0.023, Confidence: 0.136, Lift: 1.26
+- Rule: [Foam Muscle Roller] ==> [Adjustable Jump Rope]
+  Support: 0.023, Confidence: 0.125, Lift: 1.14
+- Rule: [Adjustable Jump Rope] ==> [Foam Muscle Roller]
+  Support: 0.023, Confidence: 0.212, Lift: 1.14
+- Rule: [Ceramic Flower Vase] ==> [Adjustable Jump Rope]
+  Support: 0.034, Confidence: 0.122, Lift: 1.11
+- Rule: [Adjustable Jump Rope] ==> [Ceramic Flower Vase]
+  Support: 0.034, Confidence: 0.309, Lift: 1.11
+- Rule: [Adjustable Jump Rope] ==> [Breakfast Granola]
+  Support: 0.013, Confidence: 0.115, Lift: 1.07
+- Rule: [Breakfast Granola] ==> [Adjustable Jump Rope]
+  Support: 0.013, Confidence: 0.117, Lift: 1.07
+
+--- Sample Recommendations for Customer ID: 10000 ---
+Customer Purchase History:
+  * Premium Coffee Beans
+  * French Press Coffee Maker
+  * Stainless Steel Mug
+  * Breakfast Granola
+
+Recommended Products (Item-Item Collaborative Filtering):
+  1. [Organic Whole Milk] (Code: 10004) - recommendation strength score: 27.81
+  2. [Decorative Cushions (Set of 2)] (Code: 40005) - recommendation strength score: 6.97
+  3. [LED Desk Lamp] (Code: 20005) - recommendation strength score: 5.62
+  4. [Macrame Wall Hanging] (Code: 40004) - recommendation strength score: 5.09
+  5. [Adjustable Jump Rope] (Code: 30005) - recommendation strength score: 4.92

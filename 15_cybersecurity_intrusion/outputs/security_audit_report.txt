@@ -1,0 +1,20 @@
+=== Cybersecurity Analytics: Intrusion Detection Audit ===
+
+--- Model Evaluation Metrics (Test Set) ---
+              precision    recall  f1-score   support
+
+           0       1.00      0.99      1.00       573
+           1       0.89      0.93      0.91        27
+
+    accuracy                           0.99       600
+   macro avg       0.94      0.96      0.95       600
+weighted avg       0.99      0.99      0.99       600
+
+Average Precision (AP) Score: 0.9538
+
+--- Security Operations Center (SOC) Alert Guidance ---
+1. Mitigating Alert Fatigue: Standard threshold achieves a balance of precision and recall.
+   To minimize false alarms (precision), shift the alert threshold higher. To prevent breaches
+   (recall), lower the alert threshold.
+2. Unsupervised Zero-Day Detection: The Isolation Forest successfully isolates outlier
+   connections (brute-force failure loops, buffer payloads) without training on labeled attacks.

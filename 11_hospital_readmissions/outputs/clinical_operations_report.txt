@@ -1,0 +1,18 @@
+=== Healthcare Analytics: Patient Readmission Report ===
+
+Model Diagnostic AUC: 0.745
+Readmission Rate in cohort: 28.5%
+
+--- Operations Economics & Discharge Strategy ---
+- Baseline Cost (No proactive home-care program): $1,284,000.00
+- Minimized Cost (Trigger home-care at threshold >= 0.24): $938,100.00
+==> Projected Net Financial Savings: $345,900.00
+
+--- Core Clinical Insights ---
+1. High Value of Post-Discharge Checkups: The model demonstrates that proactive clinical checkups
+   for patients with a readmission probability exceeding 0.24 significantly reduces hospital
+   expenses and improves patient recovery rates.
+2. Dominant Predictors:
+   - NumInpatientVisits: 0.2434 importance
+   - NumEmergencyVisits: 0.1785 importance
+   - NumMedications: 0.1213 importance

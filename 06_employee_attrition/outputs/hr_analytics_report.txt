@@ -1,0 +1,20 @@
+=== People Analytics & Attrition Cost Optimization Report ===
+
+Model AUC: 0.693
+
+--- Business Cost-Benefit Analysis (Test Set Evaluation) ---
+- Baseline Cost (No retention program): $1,155,000.00
+- Cost at standard model threshold (0.50): $1,134,000.00
+- Cost at business-optimal threshold (0.36): $1,077,000.00
+
+==> Net Financial Savings vs. No Action: $78,000.00
+==> Additional Savings by adjusting threshold: $57,000.00
+
+--- Core Strategic Insights ---
+1. High Value of Lower Threshold: Because replacing an employee ($15k) is much more expensive
+   than an intervention ($3k), the model suggests intervening even when attrition probability
+   is low (at the optimal threshold of 0.36). This maximizes organizational savings.
+2. Top 3 Attrition Drivers identified by Random Forest:
+   - YearsAtCompany (9.3% relative weight)
+   - MonthlyIncome (8.4% relative weight)
+   - Age (8.4% relative weight)

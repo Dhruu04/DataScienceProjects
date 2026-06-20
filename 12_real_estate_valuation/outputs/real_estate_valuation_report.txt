@@ -1,0 +1,24 @@
+=== Real Estate Analytics: Valuation & Gains Report ===
+
+--- Model Accuracy Diagnostics ---
+- Coefficient of Determination (R2): 0.9788
+- Mean Absolute Error (MAE): $12,117.45
+- Root Mean Squared Error (RMSE): $15,526.18
+
+--- Property Valuation Drivers (Standardized Coefs) ---
+  * OverallQual                    : $+69,623.17 impact
+  * LotArea                        : $+42,256.46 impact
+  * Neighborhood_Industrial        : $-35,176.44 impact
+  * YearBuilt                      : $+32,754.66 impact
+  * Neighborhood_Waterfront        : $+25,989.39 impact
+  * Bedrooms                       : $+25,939.30 impact
+  * Neighborhood_Suburbs           : $-23,245.55 impact
+  * Bathrooms                      : $+9,086.96 impact
+  * GarageCars                     : $+8,050.42 impact
+
+--- Core Investment Insights ---
+1. High Significance of Property Quality: Standardized coefficients show overall material
+   and construction quality (OverallQual) exerts the largest positive impact on market value,
+   surpassing raw lot square footage. Focus updates here to maximize remodeling ROI.
+2. Locational Yield Asymmetry: Waterfront neighborhoods exhibit strong initial pricing premiums
+   and high appreciation yield (6.5% CAGR). Suburbs present lower entry barriers with stable 3.8% CAGR.

@@ -1,0 +1,28 @@
+=== Customer Churn Prediction Performance Report ===
+
+Dataset Size: 7043 customers
+Train/Test split: 5282 / 1761 split
+
+--- Classification Report ---
+              precision    recall  f1-score   support
+
+           0       0.83      0.91      0.87      1294
+           1       0.67      0.49      0.57       467
+
+    accuracy                           0.80      1761
+   macro avg       0.75      0.70      0.72      1761
+weighted avg       0.79      0.80      0.79      1761
+
+Area Under ROC Curve (AUC): 0.8425
+
+--- Top 10 Drivers of Customer Churn ---
+1. tenure: 0.1891
+2. TotalCharges: 0.1636
+3. MonthlyCharges: 0.1239
+4. InternetService_Fiber optic: 0.0609
+5. PaymentMethod_Electronic check: 0.0582
+6. Contract_Two year: 0.0535
+7. OnlineSecurity_Yes: 0.0313
+8. Contract_One year: 0.0311
+9. TechSupport_Yes: 0.0291
+10. PaperlessBilling: 0.0265

@@ -1,0 +1,21 @@
+=== Customer Segmentation & RFM Analysis Report ===
+
+Total customers segmented: 600
+
+--- Customer Segment Metrics Summary ---
+                      Recency  Frequency     Monetary  CustomerCount
+Segment                                                             
+At-Risk Customers   13.168224  27.317757   318.629065            107
+Champions          265.265152  27.303030  2381.602500            264
+Lost / Dormant      17.588235  19.029412   209.160735             68
+Loyalists          256.801242  19.894410  1286.372609            161
+
+--- Strategic Action Plans by Segment ---
+1. Champions (Low Recency, High Frequency, High Spend)
+   - Strategy: Reward loyalty. Offer early access to new product lines. Ask for testimonials.
+2. Loyalists (Medium Recency, High Frequency, Medium/High Spend)
+   - Strategy: Cross-sell related items. Upsell premium services or memberships.
+3. At-Risk Customers (High Recency, Low/Medium Frequency, Medium Spend)
+   - Strategy: Launch email win-back campaigns with target coupons. Solicit product feedback.
+4. Lost / Dormant (Very High Recency, Very Low Frequency, Low Spend)
+   - Strategy: Lower priority. Re-engage with low-cost remarketing. Otherwise, minimize acquisition spend.

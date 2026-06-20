@@ -1,0 +1,28 @@
+=== Marketing Mix Modeling (MMM) & Attribution Report ===
+
+--- Historical Channel Return on Investment (ROI) ---
+- TV ROI: 1.27x (Every $1 spent returned $1.27 in revenue)
+- Radio ROI: 1.39x (Every $1 spent returned $1.39 in revenue)
+- Social ROI: 3.30x (Every $1 spent returned $3.30 in revenue)
+
+--- Revenue Share Attribution Summary ---
+- TV attributed share: 20.1%
+- Radio attributed share: 9.1%
+- Social attributed share: 30.3%
+- Baseline attributed share: 40.5%
+
+--- Constrained Budget Optimization solver (Total: $30k/week limit) ---
+Optimal Weekly Allocations:
+  * TV Spend      : $7.60k/week (Historical: $14.33k)
+  * Radio Spend   : $5.08k/week (Historical: $5.96k)
+  * Social Spend  : $15.94k/week (Historical: $8.33k)
+
+- Historical Average Weekly Sales Revenue: $90.81k
+- Projected Weekly Sales Revenue (Optimized budget): $95.40k
+==> Net Revenue Increase: +5.05%
+
+--- Strategic Budget Recommendations ---
+1. Shift Budget to Social Media: Social Media has the highest marginal returns (diminishing
+   returns curve is steepest here at low spend). Shift underutilised TV budget here.
+2. Maintain Radio as a low-cost driver: Radio has a lower ROI than Social, but acts as a highly
+   stable baseline generator. Maintain minimal spend to capture regional cohorts.

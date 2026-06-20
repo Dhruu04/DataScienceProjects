@@ -1,0 +1,58 @@
+=========================================================================
+             SPACE WEATHER COSMIC RAY ANOMALY DETECTOR LOG               
+=========================================================================
+
+  Telemetry Log Duration:     48.0 hours
+  Sampling Resolution:        5 seconds (resampled to 1 minute)
+  Total Anomalous Intervals:  108 minutes
+
+1. DETECTED SOLAR EVENTS & TELEMETRY ANOMALIES:
+-----------------------------------------------
+  EVENT #1:
+    - Duration window:       2.30 hrs to 3.37 hrs
+    - Peak Strike Count:     48 strikes/min
+    - Mean Mag Turbulence:    2.25 nT
+    - Core-channel Corr:     -0.037
+    - Classification:        Instrumental Sensor Anomaly (Thermal / Calibration Error)
+
+  EVENT #2:
+    - Duration window:       12.03 hrs to 13.03 hrs
+    - Peak Strike Count:     1050 strikes/min
+    - Mean Mag Turbulence:    8.93 nT
+    - Core-channel Corr:     0.978
+    - Classification:        Confirmed Solar Storm (SEP / CME Event)
+
+  EVENT #3:
+    - Duration window:       24.00 hrs to 24.00 hrs
+    - Peak Strike Count:     416 strikes/min
+    - Mean Mag Turbulence:    2.44 nT
+    - Core-channel Corr:     0.058
+    - Classification:        Instrumental Sensor Anomaly (Thermal / Calibration Error)
+
+  EVENT #4:
+    - Duration window:       28.15 hrs to 29.65 hrs
+    - Peak Strike Count:     49 strikes/min
+    - Mean Mag Turbulence:    2.27 nT
+    - Core-channel Corr:     0.013
+    - Classification:        Instrumental Sensor Anomaly (Thermal / Calibration Error)
+
+  EVENT #5:
+    - Duration window:       32.07 hrs to 32.82 hrs
+    - Peak Strike Count:     512 strikes/min
+    - Mean Mag Turbulence:    4.87 nT
+    - Core-channel Corr:     0.914
+    - Classification:        Confirmed Solar Storm (SEP / CME Event)
+
+  EVENT #6:
+    - Duration window:       42.42 hrs to 42.42 hrs
+    - Peak Strike Count:     53 strikes/min
+    - Mean Mag Turbulence:    2.16 nT
+    - Core-channel Corr:     -0.190
+    - Classification:        Instrumental Sensor Anomaly (Thermal / Calibration Error)
+
+2. SENSOR DIAGNOSTIC QUALITY RATINGS:
+-------------------------------------
+  Radiation Sensor Status:   Degraded (1 Sensor Noise anomaly flagged)
+  Magnetometer Status:       Operational (Perfect tracking of field disturbances)
+  Alert Priority Level:      HIGH (Solar Storm detected, shield satellite electronics)
+=========================================================================
