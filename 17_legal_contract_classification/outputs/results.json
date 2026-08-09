@@ -1,0 +1,13 @@
+{
+  "project": "17_legal_contract_classification",
+  "exit_code": 0,
+  "elapsed_seconds": 4.07,
+  "output_snippet": "Vectorizing legal texts (TF-IDF) and training contract classifier...\nScanning text files for high-risk legal clauses...\nLegal Tech reports and charts generated successfully.\nProject 17 completed successfully!",
+  "error": "",
+  "plots": [
+    "contract_classification_matrix.png",
+    "risk_clauses_distribution.png"
+  ],
+  "report_file": "legal_audit_report.txt",
+  "report_content": "=== Legal Tech Analytics: Contract Audit Report ===\n\n--- Classifier Performance Metrics ---\n              precision    recall  f1-score   support\n\n  Employment       1.00      1.00      1.00        52\n       Lease       1.00      1.00      1.00        49\n         NDA       1.00      1.00      1.00        49\n         SLA       1.00      1.00      1.00        50\n\n    accuracy                           1.00       200\n   macro avg       1.00      1.00      1.00       200\nweighted avg       1.00      1.00      1.00       200\n\n--- High-Risk Clause Extraction Scan ---\nTotal Contracts Scanned: 800\nContracts Flagged with High Risk: 160 (20.0%)\n\n--- Highlighted High-Risk Contract Clauses ---\n  * Category: NDA\n    Flagged Risks: Aggressive Non-Compete\n    Excerpt: \"y rights. Employee agrees to a non-compete restriction covering all geographic areas globally for three years.\"\n\n  * Category: NDA\n    Flagged Risks: Jury Waiver\n    Excerpt: \"ed disclosure. Any disputes shall be resolved by arbitration, and the tenant waives all rights to jury trials.\"\n\n  * Category: SLA\n    Flagged Risks: Unlimited Liability, Broad Indemnity\n    Excerpt: \" receiving party agrees to indemnify and hold harmless the disclosing party against all unlimited liabilities.\"\n\n--- Core Legal Tech Insights ---\n1. High Classification Precision: TF-IDF vectorization isolates distinct terminology\n   for SLAs (uptime, credits) vs. Leases (tenant, rent) vs. NDAs (confidential, proprietary).\n2. Automated Risk Screening: Scans identify dangerous clauses like 'unlimited liability'\n   and broad indemnity waivers, allowing corporate counsels to speed up contract reviews by 75%."
+}

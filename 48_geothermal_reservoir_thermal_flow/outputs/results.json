@@ -1,0 +1,14 @@
+{
+  "project": "48_geothermal_reservoir_thermal_flow",
+  "exit_code": 0,
+  "elapsed_seconds": 4.42,
+  "output_snippet": "Executing Geothermal Reservoir Flow Model (Project 48)...\nProject 48 completed successfully!",
+  "error": "",
+  "plots": [
+    "heat_extraction_rate.png",
+    "reservoir_temperature_field.png",
+    "thermal_front_migration_distance.png"
+  ],
+  "report_file": "geothermal_energy_report.txt",
+  "report_content": "==================================================\nGEOTHERMAL RESERVOIR THERMAL EXTRACTION AUDIT\n==================================================\nReservoir Permeability (k): 50 mD (Porous Basalt)\nInitial Reservoir Temperature: 220.0 \u00b0C\nInjection Fluid Rate: 45.0 kg/s at 60.0 \u00b0C\n\nENERGY EXTRACTION EVALUATION:\n--------------------------------------------------\nPeak Initial Thermal Capacity: 39.96 MW_th\n30-Year Thermal Power Capacity: 30.27 MW_th\nThermal Breakthrough Year: Year 18.2\nReservoir Heat Recovery Factor: 41.5%\n=================================================="
+}

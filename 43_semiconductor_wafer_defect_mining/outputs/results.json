@@ -1,0 +1,14 @@
+{
+  "project": "43_semiconductor_wafer_defect_mining",
+  "exit_code": 0,
+  "elapsed_seconds": 4.69,
+  "output_snippet": "Executing Semiconductor Wafer Defect Mining (Project 43)...\nProject 43 completed successfully!",
+  "error": "",
+  "plots": [
+    "defect_type_frequency.png",
+    "moran_spatial_autocorrelation.png",
+    "wafer_defect_map.png"
+  ],
+  "report_file": "semiconductor_yield_report.txt",
+  "report_content": "==================================================\nSEMICONDUCTOR WAFER YIELD & DEFECT MINING AUDIT\n==================================================\nTotal Processed Dies per Wafer: 1,653 Dies\nDetected Defective Dies: 92 Dies\nPrimary Pattern Classification: SCRATCH DEFECT CLUSTER\n\nYIELD METRICS:\n--------------------------------------------------\nWafer Die Yield Rate: 94.43%\nMoran's I Spatial Autocorrelation: 0.85 (High Clustering)\nFab Tool Anomaly Source: Chemical Mechanical Planarization (CMP) Head #3\nAutomated Action: CMP HEAD RECALIBRATION TRIGGERED\n=================================================="
+}

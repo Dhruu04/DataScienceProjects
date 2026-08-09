@@ -1,0 +1,13 @@
+{
+  "project": "22_orbital_transfer",
+  "exit_code": 0,
+  "elapsed_seconds": 3.93,
+  "output_snippet": "=================================================================\n    STARTING ASTRODYNAMICS HOHMANN TRANSFER SOLVER PIPELINE\n=================================================================\n[Simulator] Designing LEO to MEO Hohmann transfer flight plan...\n[Simulator] Executing Delta-V 1 burn: +1452.12 m/s\n[Simulator] Executing Delta-V 2 burn: +1158.69 m/s\n[Pipeline] Computing Keplerian orbital energy and velocity parameters...\n[Pipeline] Exporting technical report to: D:\\Projects\\DataScience\\22_orbital_transfer\\outputs\\orbital_transfer_report.txt\n[Pipeline] Aerospace plots and figures saved successfully.\n\n[SUCCESS] Project 22 Hohmann Transfer Astrodynamics simulation completed.\n=================================================================",
+  "error": "",
+  "plots": [
+    "orbital_trajectory.png",
+    "velocity_energy_profile.png"
+  ],
+  "report_file": "orbital_transfer_report.txt",
+  "report_content": "=========================================================================\n             LEO-TO-MEO HOHMANN ORBITAL TRANSFER MISSION REPORT          \n=========================================================================\n\n1. MISSION PARAMETERS:\n----------------------\n  Initial Orbit (LEO):        Radius: 6778.10 km (Altitude: 400.00 km)\n  Final Orbit (MEO):          Radius: 16378.10 km (Altitude: 10000.00 km)\n  Standard Earth Grav Parameter: 3.986025e+14 m^3/s^2\n\n2. ANALYTICAL HOHMANN MANEUVER CALCULATIONS:\n--------------------------------------------\n  Initial LEO Orbital Velocity (v1):   7668.60 m/s\n  Burn 1 Velocity Increment (dv1):    +1452.12 m/s (Insertion into Elliptical Transfer)\n  Transfer Periapsis Velocity:         9120.72 m/s\n  Transfer Apoapsis Velocity:          3774.62 m/s\n  Burn 2 Velocity Increment (dv2):    +1158.69 m/s (Circularization into MEO)\n  Final MEO Orbital Velocity (v2):     4933.31 m/s\n  Total Mission Delta-V Required:      2610.81 m/s\n  Transfer Time of Flight:             103.32 minutes (6199.2 seconds)\n\n3. NUMERICAL SOLVER QUALITY FLAGS:\n----------------------------------\n  Numerical Integrator:                Runge-Kutta 4th Order (RK4)\n  Integrator Time Step (dt):           5.0 seconds\n  LEO Specific Energy Drift:           3.99e-13 (Energy Conservation Pass)\n  MEO Specific Energy Drift:           7.50e-15 (Energy Conservation Pass)\n  Status:                              Orbital maneuver successfully validated.\n========================================================================="
+}

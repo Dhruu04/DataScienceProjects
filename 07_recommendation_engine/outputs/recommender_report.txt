@@ -12,14 +12,14 @@ Total Unique Products: 20
   Support: 0.023, Confidence: 0.125, Lift: 1.14
 - Rule: [Adjustable Jump Rope] ==> [Foam Muscle Roller]
   Support: 0.023, Confidence: 0.212, Lift: 1.14
-- Rule: [Ceramic Flower Vase] ==> [Adjustable Jump Rope]
-  Support: 0.034, Confidence: 0.122, Lift: 1.11
 - Rule: [Adjustable Jump Rope] ==> [Ceramic Flower Vase]
   Support: 0.034, Confidence: 0.309, Lift: 1.11
-- Rule: [Adjustable Jump Rope] ==> [Breakfast Granola]
-  Support: 0.013, Confidence: 0.115, Lift: 1.07
+- Rule: [Ceramic Flower Vase] ==> [Adjustable Jump Rope]
+  Support: 0.034, Confidence: 0.122, Lift: 1.11
 - Rule: [Breakfast Granola] ==> [Adjustable Jump Rope]
   Support: 0.013, Confidence: 0.117, Lift: 1.07
+- Rule: [Adjustable Jump Rope] ==> [Breakfast Granola]
+  Support: 0.013, Confidence: 0.115, Lift: 1.07
 
 --- Sample Recommendations for Customer ID: 10000 ---
 Customer Purchase History:

@@ -1,0 +1,14 @@
+{
+  "project": "44_chemical_reactor_thermal_runaway",
+  "exit_code": 0,
+  "elapsed_seconds": 5.08,
+  "output_snippet": "Executing Chemical Reactor Thermal Runaway (Project 44)...\nProject 44 completed successfully!",
+  "error": "",
+  "plots": [
+    "cstr_temperature_runaway.png",
+    "heat_generation_vs_removal.png",
+    "phase_plane_trajectories.png"
+  ],
+  "report_file": "chemical_reactor_report.txt",
+  "report_content": "==================================================\nEXOTHERMIC CHEMICAL REACTOR SAFETY AUDIT\n==================================================\nReactor Type: Continuous Stirred Tank Reactor (CSTR)\nKinetic Model: First-Order Exothermic Arrhenius Rate\nActivation Energy (E_a / R): 8,750 K\n\nRUNAWAY EVALUATION:\n--------------------------------------------------\nPeak Runaway Temperature: 447.8 Kelvin\nCritical Temperature Margin Exceeded: +25.0 K\nEmergency Quench Injection Response Time: 1.8 seconds\nEmergency Rupture Disc Relief System: OPERATIONAL\n=================================================="
+}

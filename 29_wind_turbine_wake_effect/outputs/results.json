@@ -1,0 +1,14 @@
+{
+  "project": "29_wind_turbine_wake_effect",
+  "exit_code": 0,
+  "elapsed_seconds": 3.91,
+  "output_snippet": "Executing Wind Turbine Wake Effect Modeling (Project 29)...\nProject 29 completed successfully!",
+  "error": "",
+  "plots": [
+    "power_production_comparison.png",
+    "turbine_power_curve.png",
+    "wind_farm_wake_deficits.png"
+  ],
+  "report_file": "wind_wake_report.txt",
+  "report_content": "==================================================\nWIND FARM JENSEN WAKE DEFICIT & POWER AUDIT\n==================================================\nFreestream Wind Velocity (u0): 12.0 m/s\nRotor Radius (r1): 40.0 meters\nWake Decay Constant (kw): 0.075 (Onshore)\nTurbine Array Spacing: 200 meters (5D Spacing)\n\nPOWER YIELD ANALYSIS:\n--------------------------------------------------\nTurbine 1 Power (Unwaked): 2394.0 kW\nTurbine 4 Power (Full Wake): 50.2 kW\nTotal Array Output: 3286.6 kW\nWind Farm Aerodynamic Efficiency: 34.32%\n================================="
+}

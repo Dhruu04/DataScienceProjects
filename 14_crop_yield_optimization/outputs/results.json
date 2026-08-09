@@ -1,0 +1,13 @@
+{
+  "project": "14_crop_yield_optimization",
+  "exit_code": 0,
+  "elapsed_seconds": 4.4,
+  "output_snippet": "Fitting crop yield response model to Nitrogen levels...\nTraining soil type classifier based on N-P-K profiles...\nAgronomy charts and report generated successfully.\nProject 14 completed successfully!",
+  "error": "",
+  "plots": [
+    "fertilizer_response.png",
+    "soil_classification_matrix.png"
+  ],
+  "report_file": "agronomy_operations_report.txt",
+  "report_content": "=== Smart Agriculture: Yield & Soil Optimization Report ===\n\n--- Fertilizer Optimization Model ---\n- Polynomial Model R-Squared: 0.3889\n- Optimal Nitrogen Application: 129.31 kg/ha\n- Estimated Maximum Yield: 7.50 tonnes/ha\n\n--- Soil Classification Accuracy Report ---\n              precision    recall  f1-score   support\n\n        Clay       1.00      1.00      1.00        25\n        Loam       1.00      1.00      1.00       203\n       Sandy       1.00      0.95      0.98        22\n\n    accuracy                           1.00       250\n   macro avg       1.00      0.98      0.99       250\nweighted avg       1.00      1.00      1.00       250\n\n--- Core Agronomy Insights ---\n1. Diminishing Fertilizer Returns: Raising Nitrogen levels beyond 129.3 kg/ha\n   decreases net crop yield due to chemical saturation and burn. Set strict cap limits.\n2. Soil-Nutrient Mapping: The Random Forest model accurately identifies soil type based\n   on N-P-K nutrient signatures, validating custom fertilization plans per soil sector."
+}

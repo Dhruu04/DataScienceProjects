@@ -1,0 +1,18 @@
+{
+  "project": "01_customer_churn",
+  "exit_code": 0,
+  "elapsed_seconds": 6.59,
+  "output_snippet": "Attempting to download Telco Customer Churn dataset...\nDataset successfully loaded from URL. Shape: (7043, 21)\nPerforming Exploratory Data Analysis (EDA)...\nPerforming Custom Survival Analysis (Kaplan-Meier)...\nTraining Random Forest Classifier...\nModel trained and reports generated successfully in 'outputs' folder.\nProject 1 processing completed successfully!",
+  "error": "",
+  "plots": [
+    "churn_distribution.png",
+    "confusion_matrix.png",
+    "contract_vs_churn.png",
+    "feature_importance.png",
+    "monthly_charges_vs_churn.png",
+    "roc_curve.png",
+    "survival_curve.png"
+  ],
+  "report_file": "metrics_report.txt",
+  "report_content": "=== Customer Churn Prediction Performance Report ===\n\nDataset Size: 7043 customers\nTrain/Test split: 5282 / 1761 split\n\n--- Classification Report ---\n              precision    recall  f1-score   support\n\n           0       0.83      0.91      0.87      1294\n           1       0.67      0.49      0.57       467\n\n    accuracy                           0.80      1761\n   macro avg       0.75      0.70      0.72      1761\nweighted avg       0.79      0.80      0.79      1761\n\nArea Under ROC Curve (AUC): 0.8425\n\n--- Top 10 Drivers of Customer Churn ---\n1. tenure: 0.1891\n2. TotalCharges: 0.1636\n3. MonthlyCharges: 0.1239\n4. InternetService_Fiber optic: 0.0609\n5. PaymentMethod_Electronic check: 0.0582\n6. Contract_Two year: 0.0535\n7. OnlineSecurity_Yes: 0.0313\n8. Contract_One year: 0.0311\n9. TechSupport_Yes: 0.0291\n10. PaperlessBilling: 0.0265"
+}

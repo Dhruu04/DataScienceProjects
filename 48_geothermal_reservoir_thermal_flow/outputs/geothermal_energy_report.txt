@@ -1,0 +1,14 @@
+==================================================
+GEOTHERMAL RESERVOIR THERMAL EXTRACTION AUDIT
+==================================================
+Reservoir Permeability (k): 50 mD (Porous Basalt)
+Initial Reservoir Temperature: 220.0 °C
+Injection Fluid Rate: 45.0 kg/s at 60.0 °C
+
+ENERGY EXTRACTION EVALUATION:
+--------------------------------------------------
+Peak Initial Thermal Capacity: 39.96 MW_th
+30-Year Thermal Power Capacity: 30.27 MW_th
+Thermal Breakthrough Year: Year 18.2
+Reservoir Heat Recovery Factor: 41.5%
+==================================================

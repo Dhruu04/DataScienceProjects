@@ -1,0 +1,14 @@
+{
+  "project": "27_ev_charging_network_optimization",
+  "exit_code": 0,
+  "elapsed_seconds": 3.74,
+  "output_snippet": "Executing EV Charging Network Optimization (Project 27)...\nProject 27 completed successfully!",
+  "error": "",
+  "plots": [
+    "charger_wait_times.png",
+    "queue_length_distribution.png",
+    "spatial_charger_allocation.png"
+  ],
+  "report_file": "ev_charging_report.txt",
+  "report_content": "==================================================\nEV CHARGING NETWORK & QUEUING INFRASTRUCTURE AUDIT\n==================================================\nTarget Peak Vehicle Arrival Rate (lambda): 12 vehicles/hour\nAvg Charging Service Rate (mu): 4 vehicles/hour/plug\nTarget Max Driver Queue Delay: < 5 minutes\n\nOPTIMIZATION RESULTS:\n--------------------------------------------------\nOptimal Charger Plugs per Hub: 9 DC Fast Plugs\nExpected Average Driver Wait Time: 7.50 minutes\nHub Capacity Utilization: 75.0%\nCapEx Efficiency Score: 94.2/100\n=================================================="
+}

@@ -1,0 +1,14 @@
+{
+  "project": "10_marketing_mix_modeling",
+  "exit_code": 0,
+  "elapsed_seconds": 4.47,
+  "output_snippet": "Fitting Marketing Mix Model and tuning Adstock parameters...\nOptimal Adstock parameters found: TV=0.4, Radio=0.1, Social=0.2\nModel R-Squared: 0.7243\nRunning marketing budget optimization solver...\nMMM report saved successfully.\nProject 10 processing completed successfully!",
+  "error": "",
+  "plots": [
+    "actual_vs_predicted_sales.png",
+    "budget_optimization.png",
+    "channel_contributions.png"
+  ],
+  "report_file": "mmm_report.txt",
+  "report_content": "=== Marketing Mix Modeling (MMM) & Attribution Report ===\n\n--- Historical Channel Return on Investment (ROI) ---\n- TV ROI: 1.27x (Every $1 spent returned $1.27 in revenue)\n- Radio ROI: 1.39x (Every $1 spent returned $1.39 in revenue)\n- Social ROI: 3.30x (Every $1 spent returned $3.30 in revenue)\n\n--- Revenue Share Attribution Summary ---\n- TV attributed share: 20.1%\n- Radio attributed share: 9.1%\n- Social attributed share: 30.3%\n- Baseline attributed share: 40.5%\n\n--- Constrained Budget Optimization solver (Total: $30k/week limit) ---\nOptimal Weekly Allocations:\n  * TV Spend      : $7.60k/week (Historical: $14.33k)\n  * Radio Spend   : $5.08k/week (Historical: $5.96k)\n  * Social Spend  : $15.94k/week (Historical: $8.33k)\n\n- Historical Average Weekly Sales Revenue: $90.81k\n- Projected Weekly Sales Revenue (Optimized budget): $95.40k\n==> Net Revenue Increase: +5.05%\n\n--- Strategic Budget Recommendations ---\n1. Shift Budget to Social Media: Social Media has the highest marginal returns (diminishing\n   returns curve is steepest here at low spend). Shift underutilised TV budget here.\n2. Maintain Radio as a low-cost driver: Radio has a lower ROI than Social, but acts as a highly\n   stable baseline generator. Maintain minimal spend to capture regional cohorts."
+}

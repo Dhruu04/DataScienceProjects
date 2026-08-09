@@ -1,0 +1,14 @@
+{
+  "project": "11_hospital_readmissions",
+  "exit_code": 0,
+  "elapsed_seconds": 5.91,
+  "output_snippet": "Performing healthcare operations cost optimization...\nHospital readmission analysis complete.\nProject 11 completed successfully!",
+  "error": "",
+  "plots": [
+    "clinical_cost_optimization.png",
+    "clinical_drivers.png",
+    "roc_curve.png"
+  ],
+  "report_file": "clinical_operations_report.txt",
+  "report_content": "=== Healthcare Analytics: Patient Readmission Report ===\n\nModel Diagnostic AUC: 0.745\nReadmission Rate in cohort: 28.5%\n\n--- Operations Economics & Discharge Strategy ---\n- Baseline Cost (No proactive home-care program): $1,284,000.00\n- Minimized Cost (Trigger home-care at threshold >= 0.24): $938,100.00\n==> Projected Net Financial Savings: $345,900.00\n\n--- Core Clinical Insights ---\n1. High Value of Post-Discharge Checkups: The model demonstrates that proactive clinical checkups\n   for patients with a readmission probability exceeding 0.24 significantly reduces hospital\n   expenses and improves patient recovery rates.\n2. Dominant Predictors:\n   - NumInpatientVisits: 0.2434 importance\n   - NumEmergencyVisits: 0.1785 importance\n   - NumMedications: 0.1213 importance"
+}

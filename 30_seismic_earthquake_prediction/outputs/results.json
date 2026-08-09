@@ -1,0 +1,14 @@
+{
+  "project": "30_seismic_earthquake_prediction",
+  "exit_code": 0,
+  "elapsed_seconds": 3.73,
+  "output_snippet": "Executing Seismic Earthquake Hazard Modeling (Project 30)...\nProject 30 completed successfully!",
+  "error": "",
+  "plots": [
+    "aftershock_decay_rate.png",
+    "mmi_intensity_zones.png",
+    "peak_ground_acceleration_map.png"
+  ],
+  "report_file": "seismic_hazard_report.txt",
+  "report_content": "==================================================\nSEISMIC EARTHQUAKE AFTERSHOCK & HAZARD AUDIT\n==================================================\nMainshock Magnitude: 7.2 Mw\nHypocentral Depth: 10.0 km\nOmori Decay Parameters: k=100.0, c=0.5, p=1.05\n\nHAZARD EVALUATION:\n--------------------------------------------------\nPredicted 30-Day Cumulative Aftershocks: 375 events\nPeak Ground Acceleration at Epicenter: 223.70 %g\nBuilding Structural Damage Threat Level: SEVERE (MMI VIII-IX)\n=================================================="
+}

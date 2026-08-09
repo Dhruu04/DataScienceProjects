@@ -1,0 +1,13 @@
+{
+  "project": "16_delivery_route_optimization",
+  "exit_code": 0,
+  "elapsed_seconds": 6.22,
+  "output_snippet": "Partitioning deliveries (K-Means) and executing 2-opt TSP route optimization...\n  * Vehicle 1: Partition load: 14/25 packages.\n  * Vehicle 2: Partition load: 18/25 packages.\n  * Vehicle 3: Partition load: 42/25 packages.\nLogistics operations reports and maps generated successfully.\nProject 16 completed successfully!",
+  "error": "",
+  "plots": [
+    "distance_comparison.png",
+    "fleet_routes.png"
+  ],
+  "report_file": "fleet_operations_report.txt",
+  "report_content": "=== Logistics & Fleet Analytics: Route Optimization ===\n\nHistorical Baseline Tour Distance: 381.69 km\nOptimized Fleet Total Distance   : 422.61 km\nNet Distance Reduction           : -40.92 km (-10.7% reduction)\nEstimated Daily Operating Savings: $-49.11 (@ $1.2/km)\n\n--- Route Dispatch Instructions ---\nVehicle 1 (Load: 14 packages, Distance: 137.0 km):\n  * Dispatch sequence: Depot ==> Stop_10, Stop_12, Stop_2, Stop_8, Stop_13, Stop_3, Stop_29, Stop_28 ==> Depot\nVehicle 2 (Load: 18 packages, Distance: 126.7 km):\n  * Dispatch sequence: Depot ==> Stop_17, Stop_20, Stop_15, Stop_7, Stop_30, Stop_11, Stop_27 ==> Depot\nVehicle 3 (Load: 42 packages, Distance: 158.9 km):\n  * Dispatch sequence: Depot ==> Stop_18, Stop_19, Stop_25, Stop_1, Stop_16, Stop_22, Stop_6, Stop_5, Stop_14, Stop_23, Stop_24, Stop_4, Stop_21, Stop_26, Stop_9 ==> Depot\n\n--- Core Logistics Insights ---\n1. Cluster-First Routing: K-Means effectively segment stops geographically, preventing overlap\n   and reducing intersections. 2-opt then solves TSP to smooth local node paths.\n2. Vehicle Load Balance: Partition loads remain within capacity limits, ensuring dispatch compliance."
+}

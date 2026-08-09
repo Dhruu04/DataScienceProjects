@@ -1,0 +1,13 @@
+{
+  "project": "25_ligo_wave_matched_filter",
+  "exit_code": 0,
+  "elapsed_seconds": 6.56,
+  "output_snippet": "=================================================================\n    STARTING RELATIVITY GRAVITATIONAL WAVE MATCHED FILTER\n=================================================================\n[Simulator] Simulating LIGO strain data and colored noise...\n[Pipeline] Running optimal frequency-domain matched filtering (FFT/PSD)...\n[Pipeline] Matched filter peak SNR: 15.71 detected at t = 2.891 s\n[Pipeline] Exporting technical report to: D:\\Projects\\DataScience\\25_ligo_wave_matched_filter\\outputs\\gravitational_wave_report.txt\n[Pipeline] Relativistic plots and figures saved successfully.\n\n[SUCCESS] Project 25 Gravitational Wave Matched Filter analysis completed.\n=================================================================",
+  "error": "",
+  "plots": [
+    "matched_filter_detection.png",
+    "spectrogram_chirp_analysis.png"
+  ],
+  "report_file": "gravitational_wave_report.txt",
+  "report_content": "=========================================================================\n             LIGO GRAVITATIONAL WAVE DETECTOR REPORT                     \n=========================================================================\n\n1. DETECTOR COALESCENCE SUMMARY:\n--------------------------------\n  Detected Signal Peak SNR:   15.71 (Detection Significance: >5-Sigma)\n  Measured Coalescence Epoch: 2.8911 seconds from trigger\n  Sampling Frequency:         4096.0 Hz\n  Inspiral Frequency Range:   30.0 Hz to 350.0 Hz\n\n2. COMPACT BINARY ASTROPHYSICS ESTIMATIONS:\n-------------------------------------------\n  Calculated Chirp Mass (Mc): 96.84 solar masses (M_sun)\n  Estimated Mass 1 (Black Hole): 84.25 M_sun\n  Estimated Mass 2 (Black Hole): 84.25 M_sun\n  Total Binary System Mass:   168.51 M_sun\n  Target Source Class:         Binary Black Hole Merger (BBH)\n\n3. DETECTOR QUALITY METRICS:\n----------------------------\n  Matched Filter:              Optimal Wiener Filter (Frequency Domain)\n  Colored Noise Calibration:   Standard LIGO Design PSD shape (Verified)\n  False Alarm Probability:     < 1.3e-7 (Highly Significant)\n  Status:                      Gravitational Wave event confirmed.\n========================================================================="
+}

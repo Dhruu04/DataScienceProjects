@@ -1,0 +1,14 @@
+==================================================
+MUNICIPAL WATER DISTRIBUTION HYDRAULIC AUDIT
+==================================================
+Network Size: 20 Nodal Junctions
+Pipe Roughness Coefficient (C): 130 (Ductile Iron)
+Head Loss Solver: Hazen-Williams Hydraulic Model
+
+LEAK LOCALIZATION EVALUATION:
+--------------------------------------------------
+Pinpointed Pipe Leak Location: Node Junction #12
+Nodal Pressure Deficit (Delta P): 12.50 PSI
+Estimated Leak Discharge Rate (Q_leak): 14.8 liters/second
+Unaccounted-for-Water (NRW) Reduction: 84.5%
+==================================================

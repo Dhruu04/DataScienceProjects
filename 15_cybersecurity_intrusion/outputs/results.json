@@ -1,0 +1,14 @@
+{
+  "project": "15_cybersecurity_intrusion",
+  "exit_code": 0,
+  "elapsed_seconds": 5.54,
+  "output_snippet": "Pre-processing logs and training Isolation Forest unsupervised detector...\nCybersecurity reports and plots generated successfully.\nProject 15 completed successfully!",
+  "error": "",
+  "plots": [
+    "anomaly_score_distribution.png",
+    "intrusion_confusion_matrix.png",
+    "precision_recall_tradeoff.png"
+  ],
+  "report_file": "security_audit_report.txt",
+  "report_content": "=== Cybersecurity Analytics: Intrusion Detection Audit ===\n\n--- Model Evaluation Metrics (Test Set) ---\n              precision    recall  f1-score   support\n\n           0       1.00      0.99      1.00       573\n           1       0.89      0.93      0.91        27\n\n    accuracy                           0.99       600\n   macro avg       0.94      0.96      0.95       600\nweighted avg       0.99      0.99      0.99       600\n\nAverage Precision (AP) Score: 0.9538\n\n--- Security Operations Center (SOC) Alert Guidance ---\n1. Mitigating Alert Fatigue: Standard threshold achieves a balance of precision and recall.\n   To minimize false alarms (precision), shift the alert threshold higher. To prevent breaches\n   (recall), lower the alert threshold.\n2. Unsupervised Zero-Day Detection: The Isolation Forest successfully isolates outlier\n   connections (brute-force failure loops, buffer payloads) without training on labeled attacks."
+}

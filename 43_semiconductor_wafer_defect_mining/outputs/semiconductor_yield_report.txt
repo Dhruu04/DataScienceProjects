@@ -1,0 +1,14 @@
+==================================================
+SEMICONDUCTOR WAFER YIELD & DEFECT MINING AUDIT
+==================================================
+Total Processed Dies per Wafer: 1,653 Dies
+Detected Defective Dies: 92 Dies
+Primary Pattern Classification: SCRATCH DEFECT CLUSTER
+
+YIELD METRICS:
+--------------------------------------------------
+Wafer Die Yield Rate: 94.43%
+Moran's I Spatial Autocorrelation: 0.85 (High Clustering)
+Fab Tool Anomaly Source: Chemical Mechanical Planarization (CMP) Head #3
+Automated Action: CMP HEAD RECALIBRATION TRIGGERED
+==================================================

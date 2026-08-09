@@ -1,0 +1,14 @@
+{
+  "project": "24_asteroid_collision_risk",
+  "exit_code": 0,
+  "elapsed_seconds": 4.36,
+  "output_snippet": "=================================================================\n    STARTING PLANETARY DEFENSE ASTEROID COLLISION SOLVER\n=================================================================\n[Simulator] Propagating asteroid state vector uncertainties...\n[Pipeline] Exporting technical report to: D:\\Projects\\DataScience\\24_asteroid_collision_risk\\outputs\\asteroid_collision_report.txt\n[Pipeline] Planetary defense plots and figures saved successfully.\n\n[SUCCESS] Project 24 Asteroid Collision risk calculation completed.\n=================================================================",
+  "error": "",
+  "plots": [
+    "bplane_impact_mapping.png",
+    "miss_distance_distribution.png",
+    "torino_hazard_matrix.png"
+  ],
+  "report_file": "asteroid_collision_report.txt",
+  "report_content": "=========================================================================\n             PLANETARY DEFENSE COLLISION RISK ANALYSIS REPORT            \n=========================================================================\n\n1. TARGET ASTEROID PHYSICAL PROPERTIES:\n---------------------------------------\n  Diameter:                   240.0 meters\n  Estimated Mass:             2.17e+10 kg\n  Relative Velocity (v_inf):  14.50 km/s\n  Impact Velocity (v_imp):    18.32 km/s (Gravitational Acceleration)\n  Potential Impact Energy:    870.52 Megatons of TNT\n\n2. CLOSE APPROACH & COLLISION PROBABILITY:\n------------------------------------------\n  Nominal Target Position:    (8500.0, -5500.0) km in b-plane\n  Nominal Miss Distance:      10124.23 km\n  Earth Physical Radius:      6378.14 km\n  Gravitational Focus Factor: 1.263x effective cross-section increase\n  Effective Collision Radius: 8056.57 km\n  Monte Carlo Runs (N):       15000\n  Recorded Collisions:        4512 hits\n  Collision Probability (Pc): 0.30080 (30.080%)\n\n3. HAZARD CLASSIFICATION:\n-------------------------\n  Torino Scale Rating:        4\n  Description:                Attention by Astronomers (A close encounter, with a 1% or greater chance of collision capable of regional devastation.)\n  Action Required:            Increase astronomer tracking frequency to refine orbit covariance.\n========================================================================="
+}

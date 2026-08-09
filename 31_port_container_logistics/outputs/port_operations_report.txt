@@ -1,0 +1,14 @@
+==================================================
+MARITIME CONTAINER PORT TERMINAL OPERATIONS AUDIT
+==================================================
+Total Vessels Serviced: 6 Containerships
+Total Cargo Volume Processed: 4,409 TEUs
+Average Crane Productivity: 35.0 TEU/hour/crane
+
+PERFORMANCE EVALUATION:
+--------------------------------------------------
+Average Vessel Turnaround Time: 21.00 hours
+Yard Terminal Capacity Utilization: 78.4%
+Berth Occupancy Rate: 82.1%
+Demurrage Cost Savings: $142,500 / shift
+==================================================

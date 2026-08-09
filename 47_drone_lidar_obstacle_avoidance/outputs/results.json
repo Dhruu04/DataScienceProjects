@@ -1,0 +1,14 @@
+{
+  "project": "47_drone_lidar_obstacle_avoidance",
+  "exit_code": 0,
+  "elapsed_seconds": 4.64,
+  "output_snippet": "Executing Drone LiDAR Obstacle Avoidance (Project 47)...\nProject 47 completed successfully!",
+  "error": "",
+  "plots": [
+    "artificial_potential_field.png",
+    "drone_3d_flight_path.png",
+    "obstacle_clearance_timeline.png"
+  ],
+  "report_file": "drone_navigation_report.txt",
+  "report_content": "==================================================\nAUTONOMOUS DRONE LIDAR NAVIGATION AUDIT\n==================================================\nLiDAR Sensor: 32-Beam 3D Real-Time Point Cloud\nNavigation Algorithm: Artificial Potential Field (APF) + Gradient Descent\nMinimum Obstacle Safety Clearance: 1.2 meters\n\nFLIGHT METRICS:\n--------------------------------------------------\nTotal Autonomous Flight Distance: 14.82 meters\nCollision Risk Factor: 0.00 (Zero Obstacle Collisions)\nAverage Flight Velocity: 4.5 m/s\nTarget Waypoint Arrival Accuracy: 0.12 meters\n=================================================="
+}

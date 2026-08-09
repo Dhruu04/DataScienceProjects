@@ -267,8 +267,10 @@ def save_and_plot(metrics, hohmann, r1, r2, output_dir):
     plt.plot(x_km[p == 2], y_km[p == 2], color="forestgreen", lw=2, label="Final Orbit (MEO, 10000km)")
     
     # Highlight burn points
-    idx_burn1 = np.where(p == 1)[0][0]
-    idx_burn2 = np.where(p == 2)[0][0]
+    where_p1 = np.where(p == 1)[0]
+    where_p2 = np.where(p == 2)[0]
+    idx_burn1 = where_p1[0] if len(where_p1) > 0 else 0
+    idx_burn2 = where_p2[0] if len(where_p2) > 0 else len(p) - 1
     plt.scatter(x_km[idx_burn1], y_km[idx_burn1], color="darkorange", s=120, zorder=5, marker="*", label="Burn 1 (LEO Departure)")
     plt.scatter(x_km[idx_burn2], y_km[idx_burn2], color="darkred", s=120, zorder=5, marker="*", label="Burn 2 (MEO Arrival)")
     

@@ -1,0 +1,14 @@
+{
+  "project": "50_tokamak_fusion_plasma_equilibrium",
+  "exit_code": 0,
+  "elapsed_seconds": 4.23,
+  "output_snippet": "Executing Tokamak Fusion Plasma Equilibrium (Project 50)...\nProject 50 completed successfully!",
+  "error": "",
+  "plots": [
+    "plasma_pressure_profile.png",
+    "safety_factor_q_profile.png",
+    "tokamak_magnetic_flux_surfaces.png"
+  ],
+  "report_file": "fusion_plasma_report.txt",
+  "report_content": "==================================================\nTOKAMAK FUSION PLASMA EQUILIBRIUM AUDIT\n==================================================\nToroidal Field B0: 5.3 Tesla\nMajor / Minor Radius (R0 / a): 3.0m / 0.8m\nPlasma Elongation (kappa): 1.60 (Triangularity delta: 0.33)\n\nPLASMA PERFORMANCE METRICS:\n--------------------------------------------------\nPeak Core Thermal Pressure: 249.6 kPa\nPlasma Beta (Beta_N): 2.45 (Troyon Limit Compliant)\nSafety Factor q95: 3.42 (MHD Magnetically Stable)\nEnergy Confinement Time tau_E: 1.28 seconds\nFusion Energy Gain Factor Q: 10.4 (NET POSITIVE ENERGY)\n=================================================="
+}

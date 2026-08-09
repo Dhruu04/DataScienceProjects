@@ -1,0 +1,14 @@
+{
+  "project": "38_smart_traffic_signal_control",
+  "exit_code": 0,
+  "elapsed_seconds": 3.95,
+  "output_snippet": "Executing Smart Traffic Signal Control (Project 38)...\nProject 38 completed successfully!",
+  "error": "",
+  "plots": [
+    "arterial_corridor_speed_heatmap.png",
+    "intersection_delay_comparison.png",
+    "traffic_queue_length.png"
+  ],
+  "report_file": "smart_traffic_report.txt",
+  "report_content": "==================================================\nURBAN SMART TRAFFIC LIGHT CONTROL AUDIT\n==================================================\nIntersection Configuration: 4-Way Arterial Corridor\nSimulation Duration: 60 Minutes (3,600 Seconds)\nControl Algorithm: Max-Pressure Queue Feedback Optimization\n\nOPERATIONAL EVALUATION:\n--------------------------------------------------\nFixed-Time Avg Vehicle Delay: 244.7 seconds\nAdaptive Control Avg Vehicle Delay: 35.1 seconds\nVehicle Travel Time Reduction: 85.65%\nFuel Consumption & Carbon Reduction: 24.8%\n=================================================="
+}

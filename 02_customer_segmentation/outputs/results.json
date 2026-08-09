@@ -1,0 +1,15 @@
+{
+  "project": "02_customer_segmentation",
+  "exit_code": 0,
+  "elapsed_seconds": 15.75,
+  "output_snippet": "Attempting to load transactional retail dataset...\nError loading dataset: HTTP Error 404: Not Found\nGenerating a realistic synthetic dataset as a fallback...\nSynthetic dataset generated. Shape: (15000, 8)\nCleaning data and calculating RFM scores...\nPre-processing RFM data (Log transform + Standard scaling)...\nRunning clustering diagnostics...\nApplying K-Means with K=4...\nSegment profiles and report saved successfully in 'outputs' folder.\nProject 2 processing completed successfully!",
+  "error": "",
+  "plots": [
+    "elbow_silhouette.png",
+    "pca_clusters.png",
+    "rfm_distributions.png",
+    "rfm_profiles.png"
+  ],
+  "report_file": "customer_segments_summary.txt",
+  "report_content": "=== Customer Segmentation & RFM Analysis Report ===\n\nTotal customers segmented: 600\n\n--- Customer Segment Metrics Summary ---\n                      Recency  Frequency     Monetary  CustomerCount\nSegment                                                             \nAt-Risk Customers   13.168224  27.317757   318.629065            107\nChampions          265.265152  27.303030  2381.602500            264\nLost / Dormant      17.588235  19.029412   209.160735             68\nLoyalists          256.801242  19.894410  1286.372609            161\n\n--- Strategic Action Plans by Segment ---\n1. Champions (Low Recency, High Frequency, High Spend)\n   - Strategy: Reward loyalty. Offer early access to new product lines. Ask for testimonials.\n2. Loyalists (Medium Recency, High Frequency, Medium/High Spend)\n   - Strategy: Cross-sell related items. Upsell premium services or memberships.\n3. At-Risk Customers (High Recency, Low/Medium Frequency, Medium Spend)\n   - Strategy: Launch email win-back campaigns with target coupons. Solicit product feedback.\n4. Lost / Dormant (Very High Recency, Very Low Frequency, Low Spend)\n   - Strategy: Lower priority. Re-engage with low-cost remarketing. Otherwise, minimize acquisition spend."
+}

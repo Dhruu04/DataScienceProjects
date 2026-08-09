@@ -1,0 +1,14 @@
+{
+  "project": "21_exoplanet_transit",
+  "exit_code": 0,
+  "elapsed_seconds": 6.63,
+  "output_snippet": "=================================================================\n    STARTING ASTROPHYSICS EXOPLANET PHOTOMETRY DETECTION PIPELINE\n=================================================================\n[Simulator] Generating high-fidelity stellar photometry data...\n[Pipeline] Cleaning telemetry & removing systematic drifts...\n[Pipeline] Searching for periodic transit signals using phase-folding dispersion...\n[Pipeline] Exoplanet signature detected! Candidate Period: 5.29739 days\n[Pipeline] Phase folding and fitting physical transit profile...\n[Pipeline] Computing Keplerian dynamics and planetary characterization...\n[Pipeline] Exporting technical report to: D:\\Projects\\DataScience\\21_exoplanet_transit\\outputs\\transit_analysis_report.txt\n[Pipeline] Visualizations and analytical plots saved successfully.\n\n[SUCCESS] Project 21 Exoplanet Photometry Analysis pipeline completed.\n=================================================================",
+  "error": "",
+  "plots": [
+    "lightcurve_cleaning.png",
+    "period_search_spectrum.png",
+    "phase_folded_transit.png"
+  ],
+  "report_file": "transit_analysis_report.txt",
+  "report_content": "Error reading report: 'utf-8' codec can't decode byte 0xb0 in position 979: invalid start byte"
+}

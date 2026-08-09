@@ -1,0 +1,14 @@
+{
+  "project": "05_ab_testing",
+  "exit_code": 0,
+  "elapsed_seconds": 4.67,
+  "output_snippet": "Performing statistical significance testing...\nPerforming Bootstrap resampling...\nGenerating Power Analysis curves...\nA/B Testing report saved successfully.\nProject 5 processing completed successfully!",
+  "error": "",
+  "plots": [
+    "bootstrap_distributions.png",
+    "conversion_rates.png",
+    "power_analysis.png"
+  ],
+  "report_file": "ab_test_report.txt",
+  "report_content": "=== A/B Testing & Optimization Significance Report ===\n\nControl Size: 6069 users, Conversions: 287 (4.729%)\nTreatment Size: 5931 users, Conversions: 335 (5.648%)\n\nObserved Lift (Absolute): 0.919%\nObserved Lift (Relative): 19.44%\n95% Bootstrap Confidence Interval of Lift: [0.142%, 1.717%]\n\n--- Hypothesis Testing Statistics ---\n1. Proportion Z-Test (Conversion outcome):\n   - Z-Statistic: 2.271\n   - P-Value: 0.023133 (Significant)\n2. Chi-Square Contingency Test:\n   - Chi2-Statistic: 4.973\n   - P-Value: 0.025744\n3. Independent Welch's T-Test (Engagement Session Duration):\n   - Control Duration: 121.6s, Treatment Duration: 136.2s\n   - T-Statistic: -6.136\n   - P-Value: 0.000000\n\n--- Power Analysis Parameters ---\n- Minimum Detectable Effect (MDE) set at: 1.0% absolute conversion difference\n- Required Sample size per group (for 80% Power at 5% alpha): 7439 users\n- Experiment Status: Underpowered sample size\n\n--- Final Conclusion & Recommendation ---\nREJECT the Null Hypothesis. The Treatment group shows statistically significant improvement."
+}

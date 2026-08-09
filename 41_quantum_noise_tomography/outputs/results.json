@@ -1,0 +1,14 @@
+{
+  "project": "41_quantum_noise_tomography",
+  "exit_code": 0,
+  "elapsed_seconds": 3.77,
+  "output_snippet": "Executing Quantum Noise Tomography (Project 41)...\nProject 41 completed successfully!",
+  "error": "",
+  "plots": [
+    "gate_fidelity_decay.png",
+    "pauli_expectation_values.png",
+    "quantum_density_matrix_3d.png"
+  ],
+  "report_file": "quantum_tomography_report.txt",
+  "report_content": "==================================================\nQUANTUM PROCESSOR NOISE & TOMOGRAPHY AUDIT\n==================================================\nTarget State: 2-Qubit Bell Entangled State (|00> + |11>)/sqrt(2)\nQuantum Characterization Method: State Density Tomography\n\nQUANTUM METRICS:\n--------------------------------------------------\nReconstructed State Fidelity F(rho, sigma): 92.40%\nSingle-Qubit Gate Error Rate: 0.20%\n2-Qubit CNOT Entangling Gate Error: 1.33%\nCoherence Time T1 / T2: 120.5 us / 84.2 us\nQuantum Advantage Threshold: SUFFICIENT FOR NISQ ALGORITHMS\n=================================================="
+}

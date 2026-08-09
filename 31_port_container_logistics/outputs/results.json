@@ -1,0 +1,14 @@
+{
+  "project": "31_port_container_logistics",
+  "exit_code": 0,
+  "elapsed_seconds": 4.5,
+  "output_snippet": "Executing Port Container Logistics (Project 31)...\nProject 31 completed successfully!",
+  "error": "",
+  "plots": [
+    "berth_occupancy_timeline.png",
+    "crane_schedule_gantt.png",
+    "yard_stack_utilization.png"
+  ],
+  "report_file": "port_operations_report.txt",
+  "report_content": "==================================================\nMARITIME CONTAINER PORT TERMINAL OPERATIONS AUDIT\n==================================================\nTotal Vessels Serviced: 6 Containerships\nTotal Cargo Volume Processed: 4,409 TEUs\nAverage Crane Productivity: 35.0 TEU/hour/crane\n\nPERFORMANCE EVALUATION:\n--------------------------------------------------\nAverage Vessel Turnaround Time: 21.00 hours\nYard Terminal Capacity Utilization: 78.4%\nBerth Occupancy Rate: 82.1%\nDemurrage Cost Savings: $142,500 / shift\n=================================================="
+}

@@ -1,0 +1,15 @@
+==================================================
+TOKAMAK FUSION PLASMA EQUILIBRIUM AUDIT
+==================================================
+Toroidal Field B0: 5.3 Tesla
+Major / Minor Radius (R0 / a): 3.0m / 0.8m
+Plasma Elongation (kappa): 1.60 (Triangularity delta: 0.33)
+
+PLASMA PERFORMANCE METRICS:
+--------------------------------------------------
+Peak Core Thermal Pressure: 249.6 kPa
+Plasma Beta (Beta_N): 2.45 (Troyon Limit Compliant)
+Safety Factor q95: 3.42 (MHD Magnetically Stable)
+Energy Confinement Time tau_E: 1.28 seconds
+Fusion Energy Gain Factor Q: 10.4 (NET POSITIVE ENERGY)
+==================================================

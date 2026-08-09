@@ -1,0 +1,14 @@
+{
+  "project": "13_student_dropout_prediction",
+  "exit_code": 0,
+  "elapsed_seconds": 5.78,
+  "output_snippet": "Preprocessing student dataset and fitting Decision Tree classifier...\nAcademic analytics reports generated.\nProject 13 completed successfully!",
+  "error": "",
+  "plots": [
+    "gpa_vs_attendance.png",
+    "risk_by_major.png",
+    "roc_curve.png"
+  ],
+  "report_file": "academic_intervention_report.txt",
+  "report_content": "=== Academic Analytics: Student Early Warning Report ===\n\nModel Diagnostic AUC: 0.708\nCohort Average Attendance Rate: 84.5%\nCohort Average Midterm Grade   : 69.9/100\n\n--- Extracted Early-Warning Logical Rules (Decision Tree) ---\n|--- AttendanceRate <= 0.75\n|   |--- StudyHoursWeekly <= 13.50\n|   |   |--- AttendanceRate <= 0.57\n|   |   |   |--- class: 0\n|   |   |--- AttendanceRate >  0.57\n|   |   |   |--- LMSAccessFrequency <= 7.50\n|   |   |   |   |--- class: 0\n|   |   |   |--- LMSAccessFrequency >  7.50\n|   |   |   |   |--- class: 1\n|   |--- StudyHoursWeekly >  13.50\n|   |   |--- AttendanceRate <= 0.67\n|   |   |   |--- HighSchoolGPA <= 3.43\n|   |   |   |   |--- class: 0\n|   |   |   |--- HighSchoolGPA >  3.43\n|   |   |   |   |--- class: 1\n|   |   |--- AttendanceRate >  0.67\n|   |   |   |--- MidtermGrade <= 97.50\n|   |   |   |   |--- class: 1\n|   |   |   |--- MidtermGrade >  97.50\n|   |   |   |   |--- class: 0\n|--- AttendanceRate >  0.75\n|   |--- MidtermGrade <= 54.50\n|   |   |--- LMSAccessFrequency <= 71.50\n|   |   |   |--- Major_Computer Science <= 0.50\n|   |   |   |   |--- class: 1\n|   |   |   |--- Major_Computer Science >  0.50\n|   |   |   |   |--- class: 1\n|   |   |--- LMSAccessFrequency >  71.50\n|   |   |   |--- LMSAccessFrequency <= 74.50\n|   |   |   |   |--- class: 0\n|   |   |   |--- LMSAccessFrequency >  74.50\n|   |   |   |   |--- class: 1\n|   |--- MidtermGrade >  54.50\n|   |   |--- StudyHoursWeekly <= 5.50\n|   |   |   |--- HighSchoolGPA <= 2.97\n|   |   |   |   |--- class: 1\n|   |   |   |--- HighSchoolGPA >  2.97\n|   |   |   |   |--- class: 0\n|   |   |--- StudyHoursWeekly >  5.50\n|   |   |   |--- HighSchoolGPA <= 2.16\n|   |   |   |   |--- class: 1\n|   |   |   |--- HighSchoolGPA >  2.16\n|   |   |   |   |--- class: 0\n\n--- Core Strategic Recommendations ---\n1. Automated Attendance Alerts: Attendance is the earliest indicator of student distress.\n   Set automated advising notifications when a student's attendance falls below 80%.\n2. Early Midterm Intervention: Midterm grades below 55% represent the second critical risk gate.\n   Deploy tutoring cohorts immediately following midterm results to stabilize grades."
+}

@@ -1,0 +1,12 @@
+{
+  "project": "07_recommendation_engine",
+  "exit_code": 0,
+  "elapsed_seconds": 6.07,
+  "output_snippet": "Loading retail transactional data...\nError loading transactional URL data: HTTP Error 404: Not Found\nGenerating realistic synthetic transactional database with product affinities...\nSynthetic transaction dataset generated. Shape: (10000, 5)\nRunning Custom Market Basket Analysis...\nBuilding Item-Item Collaborative Filtering model...\nPlotting top association rules heatmap...\nRecommendation engine report saved successfully.\nProject 7 processing completed successfully!",
+  "error": "",
+  "plots": [
+    "association_rules_heatmap.png"
+  ],
+  "report_file": "recommender_report.txt",
+  "report_content": "=== Product Recommendation & Affinity Report ===\n\nTotal Unique Customers: 500\nTotal Unique Products: 20\n\n--- Top 8 Association Rules (Market Basket Analysis) ---\n- Rule: [Breakfast Granola] ==> [Organic Whole Milk]\n  Support: 0.023, Confidence: 0.216, Lift: 1.26\n- Rule: [Organic Whole Milk] ==> [Breakfast Granola]\n  Support: 0.023, Confidence: 0.136, Lift: 1.26\n- Rule: [Foam Muscle Roller] ==> [Adjustable Jump Rope]\n  Support: 0.023, Confidence: 0.125, Lift: 1.14\n- Rule: [Adjustable Jump Rope] ==> [Foam Muscle Roller]\n  Support: 0.023, Confidence: 0.212, Lift: 1.14\n- Rule: [Adjustable Jump Rope] ==> [Ceramic Flower Vase]\n  Support: 0.034, Confidence: 0.309, Lift: 1.11\n- Rule: [Ceramic Flower Vase] ==> [Adjustable Jump Rope]\n  Support: 0.034, Confidence: 0.122, Lift: 1.11\n- Rule: [Breakfast Granola] ==> [Adjustable Jump Rope]\n  Support: 0.013, Confidence: 0.117, Lift: 1.07\n- Rule: [Adjustable Jump Rope] ==> [Breakfast Granola]\n  Support: 0.013, Confidence: 0.115, Lift: 1.07\n\n--- Sample Recommendations for Customer ID: 10000 ---\nCustomer Purchase History:\n  * Premium Coffee Beans\n  * French Press Coffee Maker\n  * Stainless Steel Mug\n  * Breakfast Granola\n\nRecommended Products (Item-Item Collaborative Filtering):\n  1. [Organic Whole Milk] (Code: 10004) - recommendation strength score: 27.81\n  2. [Decorative Cushions (Set of 2)] (Code: 40005) - recommendation strength score: 6.97\n  3. [LED Desk Lamp] (Code: 20005) - recommendation strength score: 5.62\n  4. [Macrame Wall Hanging] (Code: 40004) - recommendation strength score: 5.09\n  5. [Adjustable Jump Rope] (Code: 30005) - recommendation strength score: 4.92"
+}

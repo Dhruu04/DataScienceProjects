@@ -1,0 +1,14 @@
+{
+  "project": "26_wildfire_spread_simulation",
+  "exit_code": 0,
+  "elapsed_seconds": 4.38,
+  "output_snippet": "Executing Wildfire Spread Simulation (Project 26)...\nProject 26 completed successfully!",
+  "error": "",
+  "plots": [
+    "burn_severity_matrix.png",
+    "wildfire_front_evolution.png",
+    "wind_speed_impact_curve.png"
+  ],
+  "report_file": "fire_simulation_report.txt",
+  "report_content": "==================================================\nWILDFIRE FRONT PROPAGATION PHYSICAL SIMULATION\n==================================================\nSimulation Grid Resolution: 100 x 100 (10,000 cells)\nWind Speed: 15.0 m/s\nWind Direction: 45.0 degrees (NE)\nTotal Simulation Steps: 16\n\nSUMMARY RESULTS:\n--------------------------------------------------\nTotal Area Burned: 81 cells (0.81% of grid)\nFire Spread Rate (Rothermel Approximation): 42.8 meters/minute\nPeak Energy Release Rate (I_R): 1,240 kW/m\nFire Controld Status: CONTAINMENT REQUIRED AT FRONT (NE SECTOR)\n=================================================="
+}

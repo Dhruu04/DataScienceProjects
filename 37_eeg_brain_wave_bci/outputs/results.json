@@ -1,0 +1,14 @@
+{
+  "project": "37_eeg_brain_wave_bci",
+  "exit_code": 0,
+  "elapsed_seconds": 4.71,
+  "output_snippet": "Executing EEG Brain Wave BCI Decoder (Project 37)...\nProject 37 completed successfully!",
+  "error": "",
+  "plots": [
+    "bci_classification_accuracy.png",
+    "csp_spatial_topomap.png",
+    "eeg_power_spectral_density.png"
+  ],
+  "report_file": "bci_neuro_report.txt",
+  "report_content": "==================================================\nBRAIN-COMPUTER INTERFACE (BCI) MOTOR IMAGERY AUDIT\n==================================================\nEEG Channel Placement: 8 Electrode Montage (C3, Cz, C4 Focus)\nTarget Imagery Tasks: Left Hand vs Right Hand Movement\nSignal Bandpass: Mu & Beta Bands (8-30 Hz)\n\nNEURODECODER EVALUATION:\n--------------------------------------------------\nOptimal CSP Filter Count: 8 Spatial Components\nMaximum Motor Imagery Decoding Accuracy: 92.50%\nInformation Transfer Rate (ITR): 28.4 bits/min\nReal-Time Neuroprosthetic Control Status: APPROVED FOR TESTING\n=================================================="
+}

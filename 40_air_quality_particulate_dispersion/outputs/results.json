@@ -1,0 +1,14 @@
+{
+  "project": "40_air_quality_particulate_dispersion",
+  "exit_code": 0,
+  "elapsed_seconds": 4.45,
+  "output_snippet": "Executing Air Quality Particulate Dispersion Model (Project 40)...\nProject 40 completed successfully!",
+  "error": "",
+  "plots": [
+    "crosswind_concentration_profiles.png",
+    "ground_level_concentration.png",
+    "plume_dispersion_heatmap.png"
+  ],
+  "report_file": "air_quality_report.txt",
+  "report_content": "==================================================\nURBAN ATMOSPHERIC PM2.5 DISPERSION AUDIT\n==================================================\nEmission Rate (Q): 150.0 grams/second\nEffective Stack Height (H): 30.0 meters\nMean Wind Speed (u): 4.0 m/s (Direction: West -> East)\nPasquill Stability Class: Class C (Slightly Unstable)\n\nENVIRONMENTAL IMPACT:\n--------------------------------------------------\nPeak Ground Level PM2.5 Concentration: 0.01 ug/m3\nPeak Distance Downwind: 200 meters\nWHO 24h Threshold Exceedance Distance: 450 meters\nClean Air Regulatory Compliance: MITIGATION SCRUBBER REQUIRED\n=================================================="
+}

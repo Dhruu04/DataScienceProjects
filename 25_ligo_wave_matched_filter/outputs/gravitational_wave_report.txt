@@ -4,7 +4,7 @@
 
 1. DETECTOR COALESCENCE SUMMARY:
 --------------------------------
-  Detected Signal Peak SNR:   15.69 (Detection Significance: >5-Sigma)
+  Detected Signal Peak SNR:   15.71 (Detection Significance: >5-Sigma)
   Measured Coalescence Epoch: 2.8911 seconds from trigger
   Sampling Frequency:         4096.0 Hz
   Inspiral Frequency Range:   30.0 Hz to 350.0 Hz

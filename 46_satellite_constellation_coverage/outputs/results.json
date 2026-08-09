@@ -1,0 +1,14 @@
+{
+  "project": "46_satellite_constellation_coverage",
+  "exit_code": 0,
+  "elapsed_seconds": 3.91,
+  "output_snippet": "Executing Satellite Constellation Coverage (Project 46)...\nProject 46 completed successfully!",
+  "error": "",
+  "plots": [
+    "latitude_coverage_percentage.png",
+    "revisit_time_distribution.png",
+    "satellite_ground_track_coverage.png"
+  ],
+  "report_file": "satellite_constellation_report.txt",
+  "report_content": "==================================================\nLEO SATELLITE CONSTELLATION COVERAGE AUDIT\n==================================================\nConstellation Configuration: Walker Delta 24/4/1 (24 Satellites, 4 Planes)\nOrbit Altitude (h): 550.0 km (Inclination: 53.0 degrees)\nSensor Minimum Elevation Angle (eta): 25.0 degrees\n\nCOVERAGE EVALUATION:\n--------------------------------------------------\nGlobal Mean Revisit Time: 1.34 hours\nEquatorial Revisit Gap: 42.5 minutes\nPolar Revisit Gap: 18.2 minutes\n24-Hour Global Landmass Coverage: 98.4%\n=================================================="
+}

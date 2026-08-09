@@ -1,0 +1,14 @@
+==================================================
+URBAN SMART TRAFFIC LIGHT CONTROL AUDIT
+==================================================
+Intersection Configuration: 4-Way Arterial Corridor
+Simulation Duration: 60 Minutes (3,600 Seconds)
+Control Algorithm: Max-Pressure Queue Feedback Optimization
+
+OPERATIONAL EVALUATION:
+--------------------------------------------------
+Fixed-Time Avg Vehicle Delay: 244.7 seconds
+Adaptive Control Avg Vehicle Delay: 35.1 seconds
+Vehicle Travel Time Reduction: 85.65%
+Fuel Consumption & Carbon Reduction: 24.8%
+==================================================

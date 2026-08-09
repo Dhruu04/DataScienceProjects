@@ -1,0 +1,14 @@
+{
+  "project": "35_insurance_catastrophe_claim_modeling",
+  "exit_code": 0,
+  "elapsed_seconds": 5.5,
+  "output_snippet": "Executing Insurance Catastrophe Claim Modeling (Project 35)...\nProject 35 completed successfully!",
+  "error": "",
+  "plots": [
+    "evt_tail_fit.png",
+    "return_period_curve.png",
+    "var_expected_shortfall.png"
+  ],
+  "report_file": "catastrophe_risk_report.txt",
+  "report_content": "==================================================\nCLIMATE CATASTROPHE INSURANCE EVT RISK AUDIT\n==================================================\nTotal Historic Claims Analyzed: 2,000\nExtreme Value Theory Model: Generalized Pareto Distribution (POT)\nPOT Threshold (u): $5.00 Million\n\nSOLVENCY CAPITAL REQUIREMENT (SCR):\n--------------------------------------------------\n99.0% Value at Risk (VaR 99%): $14.49 Million\n99.0% Expected Shortfall (Tail VaR): $18.23 Million\nSolvency II Reinsurance Reserve Target: $20.97 Million\nSolvency Capital Adequacy Status: FULLY COMPLIANT\n=================================================="
+}

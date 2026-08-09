@@ -1,0 +1,14 @@
+{
+  "project": "32_algorithmic_high_frequency_trading",
+  "exit_code": 0,
+  "elapsed_seconds": 3.79,
+  "output_snippet": "Executing Algorithmic High Frequency Trading (Project 32)...\nProject 32 completed successfully!",
+  "error": "",
+  "plots": [
+    "optimal_execution_trajectory.png",
+    "order_book_market_impact.png",
+    "slippage_vs_trading_rate.png"
+  ],
+  "report_file": "hft_execution_report.txt",
+  "report_content": "==================================================\nALGORITHMIC HFT OPTIMAL EXECUTION AUDIT\n==================================================\nTotal Portfolio Order Size: 100,000 Shares\nExecution Horizon (T): 1.0 Trading Day\nRisk Aversion Parameter (gamma): 2.0e-06\nPermanent Market Impact (gamma_p): 1.5e-06\n\nOPTIMIZATION EVALUATION:\n--------------------------------------------------\nExpected Implementation Shortfall (IS): 12.4 bps\nSlippage Savings vs TWAP: $38,420\nAverage Trading Velocity: 100,001.5 shares/sec\nSharpe Ratio of Execution Strategy: 2.84\n=================================================="
+}

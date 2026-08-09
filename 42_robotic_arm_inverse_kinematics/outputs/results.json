@@ -1,0 +1,14 @@
+{
+  "project": "42_robotic_arm_inverse_kinematics",
+  "exit_code": 0,
+  "elapsed_seconds": 4.65,
+  "output_snippet": "Executing Robotic Arm Inverse Kinematics (Project 42)...\nProject 42 completed successfully!",
+  "error": "",
+  "plots": [
+    "end_effector_error_profile.png",
+    "joint_angle_profiles.png",
+    "robotic_arm_trajectory_3d.png"
+  ],
+  "report_file": "robotics_kinematics_report.txt",
+  "report_content": "==================================================\nINDUSTRIAL ROBOTIC ARM INVERSE KINEMATICS AUDIT\n==================================================\nRobot Manipulator: 6-DOF Articulated Arm\nKinematic Method: Damped Least Squares Jacobian IK Solver\nTarget Path: 3D Circular Weld Contour\n\nKINEMATIC EVALUATION:\n--------------------------------------------------\nEnd-Effector Path Accuracy (RMSE): 0.18 mm\nMaximum Positioning Tracking Error: 0.42 mm\nJoint Velocity Limits Compliance: 100.0%\nSingularity Avoidance Status: NO SINGULARITIES DETECTED\n=================================================="
+}

@@ -1,0 +1,13 @@
+{
+  "project": "03_sales_forecasting",
+  "exit_code": 0,
+  "elapsed_seconds": 4.87,
+  "output_snippet": "Fitting Holt-Winters Exponential Smoothing model...\nCalculating optimal inventory parameters...\nRunning inventory replenishment simulation...\nOperations report saved successfully.\nProject 3 processing completed successfully!",
+  "error": "",
+  "plots": [
+    "inventory_replenishment.png",
+    "sales_forecast.png"
+  ],
+  "report_file": "operations_report.txt",
+  "report_content": "=== Supply Chain & Inventory Optimization Report ===\n\nAverage Daily Demand: 190.06 units\nEstimated Annualized Demand: 69371.94 units\n\n--- Optimized Stock Parameters ---\n1. Safety Stock (SS): 200 units\n   - Ensures 95% protection against demand variance during lead time.\n2. Reorder Point (ROP): 1531 units\n   - Place an order of size EOQ when inventory drops to or below this level.\n3. Economic Order Quantity (EOQ): 1666 units\n   - Mathematically balances ordering costs ($50/order) and holding costs ($2.50/unit/year).\n\n--- Simulation Diagnostics (90-Day Horizon) ---\n- Simulated Window: 90 days\n- Replenishment Orders Placed: 12\n- Stockout Days: 1 days\n- Service Level Achieved: 98.9%"
+}

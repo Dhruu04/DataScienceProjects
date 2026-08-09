@@ -1,0 +1,14 @@
+{
+  "project": "34_airline_crew_rostering",
+  "exit_code": 0,
+  "elapsed_seconds": 4.5,
+  "output_snippet": "Executing Airline Crew Rostering (Project 34)...\nProject 34 completed successfully!",
+  "error": "",
+  "plots": [
+    "crew_duty_hours.png",
+    "crew_fatigue_distribution.png",
+    "pairing_cost_reduction.png"
+  ],
+  "report_file": "crew_rostering_report.txt",
+  "report_content": "==================================================\nAIRLINE FLIGHT CREW ROSTERING & ILP OPTIMIZATION AUDIT\n==================================================\nTotal Flight Crews Scheduled: 12 Pilots/Cabin Personnel\nLegal Duty Limit Constraint: 60.0 Hours/Week\nObjective Function: Minimize Layover Costs + Overtime Pay\n\nOPTIMIZATION EVALUATION:\n--------------------------------------------------\nUnoptimized Overtime Hours: 105.0 hours\nILP Optimized Overtime Hours: 0.0 hours\nTotal Crew Operational Cost Reduction: 27.00%\nFAA Regulatory Fatigue Compliance Rate: 100.0%\n=================================================="
+}

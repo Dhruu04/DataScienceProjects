@@ -1,0 +1,13 @@
+==================================================
+SEISMIC EARTHQUAKE AFTERSHOCK & HAZARD AUDIT
+==================================================
+Mainshock Magnitude: 7.2 Mw
+Hypocentral Depth: 10.0 km
+Omori Decay Parameters: k=100.0, c=0.5, p=1.05
+
+HAZARD EVALUATION:
+--------------------------------------------------
+Predicted 30-Day Cumulative Aftershocks: 375 events
+Peak Ground Acceleration at Epicenter: 223.70 %g
+Building Structural Damage Threat Level: SEVERE (MMI VIII-IX)
+==================================================

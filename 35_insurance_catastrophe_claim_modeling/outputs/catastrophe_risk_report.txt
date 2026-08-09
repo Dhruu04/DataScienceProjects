@@ -1,0 +1,14 @@
+==================================================
+CLIMATE CATASTROPHE INSURANCE EVT RISK AUDIT
+==================================================
+Total Historic Claims Analyzed: 2,000
+Extreme Value Theory Model: Generalized Pareto Distribution (POT)
+POT Threshold (u): $5.00 Million
+
+SOLVENCY CAPITAL REQUIREMENT (SCR):
+--------------------------------------------------
+99.0% Value at Risk (VaR 99%): $14.49 Million
+99.0% Expected Shortfall (Tail VaR): $18.23 Million
+Solvency II Reinsurance Reserve Target: $20.97 Million
+Solvency Capital Adequacy Status: FULLY COMPLIANT
+==================================================

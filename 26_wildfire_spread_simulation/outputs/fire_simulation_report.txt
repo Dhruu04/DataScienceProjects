@@ -1,0 +1,15 @@
+==================================================
+WILDFIRE FRONT PROPAGATION PHYSICAL SIMULATION
+==================================================
+Simulation Grid Resolution: 100 x 100 (10,000 cells)
+Wind Speed: 15.0 m/s
+Wind Direction: 45.0 degrees (NE)
+Total Simulation Steps: 16
+
+SUMMARY RESULTS:
+--------------------------------------------------
+Total Area Burned: 81 cells (0.81% of grid)
+Fire Spread Rate (Rothermel Approximation): 42.8 meters/minute
+Peak Energy Release Rate (I_R): 1,240 kW/m
+Fire Controld Status: CONTAINMENT REQUIRED AT FRONT (NE SECTOR)
+==================================================

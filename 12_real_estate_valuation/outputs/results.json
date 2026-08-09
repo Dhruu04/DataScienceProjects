@@ -1,0 +1,14 @@
+{
+  "project": "12_real_estate_valuation",
+  "exit_code": 0,
+  "elapsed_seconds": 5.42,
+  "output_snippet": "Preprocessing housing dataset and fitting Ridge Regression...\nRunning 5-year investment appreciation model...\nReal Estate reports generated successfully.\nProject 12 completed successfully!",
+  "error": "",
+  "plots": [
+    "capital_gains_forecast.png",
+    "feature_coefficients.png",
+    "house_price_fit.png"
+  ],
+  "report_file": "real_estate_valuation_report.txt",
+  "report_content": "=== Real Estate Analytics: Valuation & Gains Report ===\n\n--- Model Accuracy Diagnostics ---\n- Coefficient of Determination (R2): 0.9788\n- Mean Absolute Error (MAE): $12,117.45\n- Root Mean Squared Error (RMSE): $15,526.18\n\n--- Property Valuation Drivers (Standardized Coefs) ---\n  * OverallQual                    : $+69,623.17 impact\n  * LotArea                        : $+42,256.46 impact\n  * Neighborhood_Industrial        : $-35,176.44 impact\n  * YearBuilt                      : $+32,754.66 impact\n  * Neighborhood_Waterfront        : $+25,989.39 impact\n  * Bedrooms                       : $+25,939.30 impact\n  * Neighborhood_Suburbs           : $-23,245.55 impact\n  * Bathrooms                      : $+9,086.96 impact\n  * GarageCars                     : $+8,050.42 impact\n\n--- Core Investment Insights ---\n1. High Significance of Property Quality: Standardized coefficients show overall material\n   and construction quality (OverallQual) exerts the largest positive impact on market value,\n   surpassing raw lot square footage. Focus updates here to maximize remodeling ROI.\n2. Locational Yield Asymmetry: Waterfront neighborhoods exhibit strong initial pricing premiums\n   and high appreciation yield (6.5% CAGR). Suburbs present lower entry barriers with stable 3.8% CAGR."
+}

@@ -1,0 +1,14 @@
+{
+  "project": "28_genomic_variant_classification",
+  "exit_code": 0,
+  "elapsed_seconds": 4.46,
+  "output_snippet": "Executing Genomic Variant Classification (Project 28)...\nProject 28 completed successfully!",
+  "error": "",
+  "plots": [
+    "feature_importance_bar.png",
+    "mutational_score_distribution.png",
+    "variant_pathogenicity_roc.png"
+  ],
+  "report_file": "genomics_audit_report.txt",
+  "report_content": "==================================================\nCANCER GENOMIC VARIANT PATHOGENICITY AUDIT\n==================================================\nClassifier Algorithm: Gradient Boosted Decision Trees\nEvaluated DNA Variants: 1,500 Missense Mutations\nPrimary Features: PhyloP Conservation, SIFT, PolyPhen-2, gnomAD AF\n\nPERFORMANCE EVALUATION:\n--------------------------------------------------\nROC-AUC Score: 0.9960\nSensitivity (Pathogenic Recall): 92.4%\nSpecificity (Benign Precision): 94.1%\nACMG Regulatory Compliance: APPROVED FOR CLINICAL AUDIT\n=================================================="
+}

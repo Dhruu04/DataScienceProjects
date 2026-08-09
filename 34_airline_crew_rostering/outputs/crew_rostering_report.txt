@@ -1,0 +1,14 @@
+==================================================
+AIRLINE FLIGHT CREW ROSTERING & ILP OPTIMIZATION AUDIT
+==================================================
+Total Flight Crews Scheduled: 12 Pilots/Cabin Personnel
+Legal Duty Limit Constraint: 60.0 Hours/Week
+Objective Function: Minimize Layover Costs + Overtime Pay
+
+OPTIMIZATION EVALUATION:
+--------------------------------------------------
+Unoptimized Overtime Hours: 105.0 hours
+ILP Optimized Overtime Hours: 0.0 hours
+Total Crew Operational Cost Reduction: 27.00%
+FAA Regulatory Fatigue Compliance Rate: 100.0%
+==================================================

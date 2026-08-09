@@ -1,0 +1,14 @@
+{
+  "project": "09_sentiment_analysis",
+  "exit_code": 0,
+  "elapsed_seconds": 6.92,
+  "output_snippet": "Calculating sentiment polarity scores using lexicon classifier...\nRunning Latent Dirichlet Allocation (LDA) Topic Modeling...\nNLP analysis report saved successfully.\nProject 9 processing completed successfully!",
+  "error": "",
+  "plots": [
+    "ratings_vs_sentiment.png",
+    "sentiment_distribution.png",
+    "topic_keywords.png"
+  ],
+  "report_file": "nlp_feedback_report.txt",
+  "report_content": "=== Sentiment Analysis & Topic Modeling NLP Report ===\n\nTotal Feedback Reviews Analyzed: 1000\n\n--- Sentiment Metrics Summary ---\n- Positive Reviews: 68.2%\n- Negative Reviews: 26.9%\n- Neutral Reviews: 4.9%\n- Average Sentiment Score: 0.380\n\n--- Sample Reviews with Sentiment Classification ---\n* Positive Review Sample:\n  \"The stainless steel mug keeps my coffee hot all day. High-quality construction.\"\n* Negative Review Sample:\n  \"Water bottle dented easily. The lid leaks and is hard to open.\"\n\n--- Discovered Customer Themes (LDA Topics) ---\n- Topic 1: water, keeps, high, quality, cold, rope, jump, looks\n- Topic 2: great, desk, durable, evenly, design, cooks, resistance, bands\n- Topic 3: cheap, quality, keyboard, mechanical, love, worth, folders, soft\n- Topic 4: use, beautiful, easy, french, press, candle, smells, clean\n- Topic 5: perfect, excellent, great, paper, notebooks, fast, ink, eco\n\n--- Core Product Quality Insights ---\n1. High Sentiment Correlation: Review stars align tightly with calculated sentiment polarity,\n   validating the custom lexicon mapping. Textual comments provide nuance beyond ratings.\n2. Actionable Topic Keywords: Topics clearly isolate product quality issues (e.g. broken,\n   cheap, return, leak) from positive user experiences (e.g. love, great, works, durable).\n   Category managers can use this to investigate specific hardware issues."
+}

@@ -1,0 +1,14 @@
+{
+  "project": "49_carbon_capture_co2_migration",
+  "exit_code": 0,
+  "elapsed_seconds": 5.24,
+  "output_snippet": "Executing Carbon Capture CO2 Migration Model (Project 49)...\nProject 49 completed successfully!",
+  "error": "",
+  "plots": [
+    "caprock_overpressure_profile.png",
+    "carbon_dissolution_timeline.png",
+    "co2_plume_migration_map.png"
+  ],
+  "report_file": "carbon_storage_report.txt",
+  "report_content": "==================================================\nCARBON CAPTURE & STORAGE (CCS) SEQUESTRATION AUDIT\n==================================================\nTarget Formation: Deep Saline Aquifer (2,200m Depth)\nInjection Horizon: 20 Years at 1.5 Million Tons/Year\nReservoir Porosity (phi): 22.0% (Permeability: 120 mD)\n\nSEQUESTRATION EVALUATION:\n--------------------------------------------------\nTotal Injected Carbon Volume: 30.0 Million Metric Tons\nSupercritical Plume Max Radius: 820 meters\nCaprock Seal Integrity Index: 99.98% (Zero Leakage Risk)\n100-Year Permanent Mineralization Share: 26.4%\n=================================================="
+}

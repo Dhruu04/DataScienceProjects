@@ -1,0 +1,13 @@
+{
+  "project": "08_clv_prediction",
+  "exit_code": 0,
+  "elapsed_seconds": 4.96,
+  "output_snippet": "Aggregating transactional logs into customer-level RFM metrics...\nProjecting future customer transactions and Customer Lifetime Value (CLV)...\nCLV financial report saved successfully.\nProject 8 processing completed successfully!",
+  "error": "",
+  "plots": [
+    "clv_cohort_projections.png",
+    "recency_frequency_grid.png"
+  ],
+  "report_file": "clv_financial_report.txt",
+  "report_content": "=== Customer Lifetime Value (CLV) Financial Report ===\n\nAggregate Predicted Portfolio Net CLV (360-day): $183,935.36\nAverage Predicted Net CLV per Customer (360-day): $306.56\nAssumed Gross Margin: 35%\n\n--- Acquisition Economics Guidance ---\n- Maximum Sustainable CAC (CLV:CAC = 3:1 limit): $102.19 per acquisition\n  - Spend below this threshold to maintain highly profitable customer unit economics.\n- Aggressive/Growth CAC threshold (CLV:CAC = 2:1 limit): $153.28\n\n--- Cohort Analysis Breakdown ---\n         Count  HistoricalAOV  MeanP_Active  AveragePredictedCLV\nCohort                                                          \n2024-Q1    142     831.430352      0.749032           315.342358\n2024-Q2    139     642.723957      0.729871           278.398960\n2024-Q3    146     617.074452      0.732892           302.888410\n2024-Q4    173     604.090462      0.704748           325.072753\n\n--- Core Operations Recommendations ---\n1. High Value Focus (VIPs): The top 10% of customers generate over 45% of forecasted CLV.\n   Allocate high-touch customer support and customized retention budgets here.\n2. Active Probability Alerts: Prioritize re-engagement campaigns for customers whose P_Active\n   drops below 50%, as reactivation costs are 5x lower than net new acquisition costs."
+}

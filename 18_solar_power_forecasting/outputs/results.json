@@ -1,0 +1,13 @@
+{
+  "project": "18_solar_power_forecasting",
+  "exit_code": 0,
+  "elapsed_seconds": 4.28,
+  "output_snippet": "Training Random Forest weather-to-generation solar forecaster...\nClean energy solar forecasts generated successfully.\nProject 18 completed successfully!",
+  "error": "",
+  "plots": [
+    "actual_vs_forecasted_generation.png",
+    "weather_correlation_matrix.png"
+  ],
+  "report_file": "solar_generation_report.txt",
+  "report_content": "=== Clean Energy Analytics: Solar Generation Forecast ===\n\n--- Model Accuracy Diagnostics ---\n- Forecast Coefficient of Determination (R2): 0.9997\n- Mean Absolute Forecast Error (MAE): 1.51 kWh\n- Root Mean Squared Forecast Error (RMSE): 2.36 kWh\n\n--- Core Clean Energy Insights ---\n1. High Temperature Efficiency Decay: The correlation heatmap reveals that while higher\n   temperature matches high solar generation, the efficiency of PV panels begins to decay\n   due to thermal resistance above 25C. Keep panels ventilated or consider cooling solutions.\n2. Weather Dependency: Irradiance and Cloud Cover are the primary indicators of energy feed.\n   Using this Random Forest predictor, grid operators can anticipate power swings to manage storage."
+}

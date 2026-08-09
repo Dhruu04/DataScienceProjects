@@ -1,0 +1,14 @@
+{
+  "project": "39_water_distribution_pipe_leak",
+  "exit_code": 0,
+  "elapsed_seconds": 4.65,
+  "output_snippet": "Executing Water Distribution Pipe Leak Detector (Project 39)...\nProject 39 completed successfully!",
+  "error": "",
+  "plots": [
+    "flow_rate_hydraulic_head.png",
+    "hydraulic_pressure_map.png",
+    "leak_localization_spectrum.png"
+  ],
+  "report_file": "water_network_report.txt",
+  "report_content": "==================================================\nMUNICIPAL WATER DISTRIBUTION HYDRAULIC AUDIT\n==================================================\nNetwork Size: 20 Nodal Junctions\nPipe Roughness Coefficient (C): 130 (Ductile Iron)\nHead Loss Solver: Hazen-Williams Hydraulic Model\n\nLEAK LOCALIZATION EVALUATION:\n--------------------------------------------------\nPinpointed Pipe Leak Location: Node Junction #12\nNodal Pressure Deficit (Delta P): 12.50 PSI\nEstimated Leak Discharge Rate (Q_leak): 14.8 liters/second\nUnaccounted-for-Water (NRW) Reduction: 84.5%\n=================================================="
+}
